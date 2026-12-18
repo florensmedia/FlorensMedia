@@ -712,7 +712,7 @@ footer{
 .reveal.visible{opacity:1;transform:none}
 
 @media(max-width:900px){
-  .hero video{object-position:54% center;transform:translateX(24vw) scale(1.16)}
+  .hero video{object-position:center center;transform:scale(1.08)}
   .site-header{padding:18px 20px}
   .nav a:not(:last-child){display:none}
   .hero-inner{padding:100px 20px 34px}
@@ -1093,8 +1093,10 @@ if(heroVideo){
   });
   window.addEventListener('scroll',()=>{
     const y = Math.min(window.scrollY * .025, 18);
-    const x = window.matchMedia('(max-width:900px)').matches ? '4vw' : '7vw';
-    heroVideo.style.transform = `translateX(calc(14vw + ${x})) translateY(${y}px) scale(1.08)`;
+    const mobil = window.matchMedia('(max-width:900px)').matches;
+    heroVideo.style.transform = mobil
+      ? `translateY(${y}px) scale(1.08)`
+      : `translateX(calc(14vw + 7vw)) translateY(${y}px) scale(1.08)`;
   },{passive:true});
 }
 
