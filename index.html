@@ -1,725 +1,1279 @@
 <!DOCTYPE html>
-<html lang="ro" class="scroll-smooth">
+
+<html lang="ro">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="robots" content="noindex, nofollow" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlanX by Florens Media — software de media planning TV și Radio</title>
-  <meta name="description" content="PlanX: aplicație desktop pentru planificarea, evaluarea și monitorizarea campaniilor TV și Radio. Estimări pe audiențe măsurate, corectate cu sezonalitatea. Datele rămân pe calculatorul plannerului." />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultanță media independentă — Florens Media Strategy</title>
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta content="Consultanță media independentă: strategie media, analiza audiențelor, evaluarea planurilor și a campaniilor, dashboarduri. Peste 20 de ani în TV și media." name="description"/>
+<link rel="canonical" href="https://florensmedia.ro/"/>
+<meta name="robots" content="index,follow"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Florens Media"/>
+<meta property="og:locale" content="ro_RO"/>
+<meta property="og:locale:alternate" content="en_GB"/>
+<meta property="og:url" content="https://florensmedia.ro/"/>
+<meta property="og:title" content="Florens Media — Consultanță media independentă"/>
+<meta property="og:description" content="Strategie media, analiza audiențelor, evaluarea planurilor și a campaniilor. Nu vând media și nu am inventar de ocupat — lucrez doar pentru obiectivele tale."/>
+<meta property="og:image" content="https://florensmedia.ro/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="theme-color" content="#141414"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Florens Media", "legalName": "FLORENS MEDIA STRATEGY S.R.L.", "url": "https://florensmedia.ro/", "logo": "https://florensmedia.ro/logo-512.png", "image": "https://florensmedia.ro/og-image.jpg", "description": "Consultanță media independentă: strategie media, analiza audiențelor, evaluarea planurilor media și a campaniilor, dashboarduri. Peste 20 de ani de experiență în TV și media offline.", "telephone": "+40745022230", "email": "office@florensmedia.ro", "taxID": "55617551", "address": {"@type": "PostalAddress", "streetAddress": "Str. Muzelor nr. 33", "addressLocality": "Bragadiru", "addressRegion": "Ilfov", "addressCountry": "RO"}, "areaServed": {"@type": "Country", "name": "România"}, "founder": {"@type": "Person", "name": "Nicoleta Florescu", "jobTitle": "Founder"}, "knowsAbout": ["strategie media", "planificare media", "media research", "analiza audiențelor TV", "evaluarea campaniilor", "post-buy", "share of voice", "dashboarduri media", "consultanță media independentă"], "availableLanguage": ["ro", "en"], "sameAs": ["https://www.linkedin.com/company/florens-media/"]}</script>
+<style>
+:root{
+  --ink:#141414;
+  --paper:#f5f2eb;
+  --paper-2:#ebe6dc;
+  --muted:#77756f;
+  --line:rgba(20,20,20,.18);
+  --accent:#8f4f39;
+  --contact:#304943;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  background:var(--paper);
+  font-family:Inter, Arial, Helvetica, sans-serif;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img,video{display:block;max-width:100%}
+::selection{background:var(--ink);color:var(--paper)}
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+.site-header{
+  position:fixed;
+  inset:0 0 auto 0;
+  z-index:50;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 34px;
+  color:var(--white);
+  background:rgba(17,17,17,.72);
+  border-bottom:1px solid rgba(255,255,255,.1);
+  -webkit-backdrop-filter:blur(14px) saturate(120%);
+  backdrop-filter:blur(14px) saturate(120%);
+}
+.wordmark{
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:18px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.nav{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+}
+.nav a{opacity:.86;transition:.2s}
+.nav a:hover{opacity:1}
 
-  <!-- CSS Tailwind compilat (fără CDN) -->
-  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-3{bottom:.75rem}.bottom-4{bottom:1rem}.right-3{right:.75rem}.right-4{right:1rem}.top-0{top:0}.z-40{z-index:40}.z-50{z-index:50}.mx-1\.5{margin-left:.375rem;margin-right:.375rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-14{margin-bottom:3.5rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:.25rem}.mt-0\.5{margin-top:.125rem}.mt-10{margin-top:2.5rem}.mt-11{margin-top:2.75rem}.mt-12{margin-top:3rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[16\/10\]{aspect-ratio:16/10}.aspect-\[1794\/1584\]{aspect-ratio:1794/1584}.aspect-video{aspect-ratio:16/9}.h-16{height:4rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-\[18px\]{height:18px}.h-auto{height:auto}.h-full{height:100%}.w-10{width:2.5rem}.w-16{width:4rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.w-\[18px\]{width:18px}.w-full{width:100%}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.scroll-mt-28{scroll-margin-top:7rem}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-14{gap:3.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.gap-8{gap:2rem}.space-y-0>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0px*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.space-y-7>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.75rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.text-wrap{text-wrap:wrap}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-copper\/50{border-color:hsla(26,43%,59%,.5)}.border-copper\/60{border-color:hsla(26,43%,59%,.6)}.border-cream\/15{border-color:hsla(42,31%,94%,.15)}.border-cream\/20{border-color:hsla(42,31%,94%,.2)}.border-cream\/25{border-color:hsla(42,31%,94%,.25)}.border-cream\/30{border-color:hsla(42,31%,94%,.3)}.border-cream\/35{border-color:hsla(42,31%,94%,.35)}.border-cream\/45{border-color:hsla(42,31%,94%,.45)}.border-ink\/15{border-color:rgba(22,22,20,.15)}.bg-\[\#0E1E1A\]\/95{background-color:rgba(14,30,26,.95)}.bg-charcoal{--tw-bg-opacity:1;background-color:rgb(28 28 26/var(--tw-bg-opacity,1))}.bg-charcoal\/50{background-color:rgba(28,28,26,.5)}.bg-copper\/10{background-color:hsla(26,43%,59%,.1)}.bg-copper\/15{background-color:hsla(26,43%,59%,.15)}.bg-cream{--tw-bg-opacity:1;background-color:rgb(244 241 234/var(--tw-bg-opacity,1))}.bg-cream\/10{background-color:hsla(42,31%,94%,.1)}.bg-cream\/\[0\.03\]{background-color:hsla(42,31%,94%,.03)}.bg-forest{--tw-bg-opacity:1;background-color:rgb(35 55 46/var(--tw-bg-opacity,1))}.bg-matte{--tw-bg-opacity:1;background-color:rgb(20 20 18/var(--tw-bg-opacity,1))}.bg-matte\/5{background-color:rgba(20,20,18,.05)}.bg-matte\/80{background-color:rgba(20,20,18,.8)}.bg-matte\/90{background-color:rgba(20,20,18,.9)}.bg-matte\/95{background-color:rgba(20,20,18,.95)}.bg-transparent{background-color:transparent}.bg-white\/60{background-color:hsla(0,0%,100%,.6)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-\[\#1A1A18\]{--tw-gradient-from:#1a1a18 var(--tw-gradient-from-position);--tw-gradient-to:rgba(26,26,24,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-matte{--tw-gradient-to:rgba(20,20,18,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#141412 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-\[\#10100E\]{--tw-gradient-to:#10100e var(--tw-gradient-to-position)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.object-left-top{-o-object-position:left top;object-position:left top}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-8{padding:2rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.px-9{padding-left:2.25rem;padding-right:2.25rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-9{padding-top:2.25rem;padding-bottom:2.25rem}.pb-10{padding-bottom:2.5rem}.pb-14{padding-bottom:3.5rem}.pb-20{padding-bottom:5rem}.pl-6{padding-left:1.5rem}.pt-12{padding-top:3rem}.pt-14{padding-top:3.5rem}.pt-2{padding-top:.5rem}.pt-7{padding-top:1.75rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-light{font-weight:300}.font-medium{font-weight:500}.font-normal{font-weight:400}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.2\]{line-height:1.2}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-\[0\.12em\]{letter-spacing:.12em}.tracking-\[0\.14em\]{letter-spacing:.14em}.tracking-\[0\.16em\]{letter-spacing:.16em}.tracking-\[0\.18em\]{letter-spacing:.18em}.text-bodydark{--tw-text-opacity:1;color:rgb(184 181 173/var(--tw-text-opacity,1))}.text-bodydark\/60{color:hsla(44,7%,70%,.6)}.text-bodydark\/75{color:hsla(44,7%,70%,.75)}.text-bodydark\/80{color:hsla(44,7%,70%,.8)}.text-bodylight{--tw-text-opacity:1;color:rgb(74 72 66/var(--tw-text-opacity,1))}.text-copper{--tw-text-opacity:1;color:rgb(196 146 107/var(--tw-text-opacity,1))}.text-cream{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.text-cream\/55{color:hsla(42,31%,94%,.55)}.text-cream\/60{color:hsla(42,31%,94%,.6)}.text-cream\/65{color:hsla(42,31%,94%,.65)}.text-cream\/70{color:hsla(42,31%,94%,.7)}.text-cream\/75{color:hsla(42,31%,94%,.75)}.text-cream\/80{color:hsla(42,31%,94%,.8)}.text-cream\/90{color:hsla(42,31%,94%,.9)}.text-ink{--tw-text-opacity:1;color:rgb(22 22 20/var(--tw-text-opacity,1))}.text-ink\/70{color:rgba(22,22,20,.7)}.text-matte{--tw-text-opacity:1;color:rgb(20 20 18/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.drop-shadow-2xl{--tw-drop-shadow:drop-shadow(0 25px 25px rgba(0,0,0,.15))}.drop-shadow-2xl,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}.selection\:bg-copper\/30 ::-moz-selection{background-color:hsla(26,43%,59%,.3)}.selection\:bg-copper\/30 ::selection{background-color:hsla(26,43%,59%,.3)}.selection\:text-cream ::-moz-selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:text-cream ::selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:bg-copper\/30::-moz-selection{background-color:hsla(26,43%,59%,.3)}.selection\:bg-copper\/30::selection{background-color:hsla(26,43%,59%,.3)}.selection\:text-cream::-moz-selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:text-cream::selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.hover\:border-copper:hover{--tw-border-opacity:1;border-color:rgb(196 146 107/var(--tw-border-opacity,1))}.hover\:bg-copper:hover{--tw-bg-opacity:1;background-color:rgb(196 146 107/var(--tw-bg-opacity,1))}.hover\:bg-cream:hover{--tw-bg-opacity:1;background-color:rgb(244 241 234/var(--tw-bg-opacity,1))}.hover\:text-copper:hover{--tw-text-opacity:1;color:rgb(196 146 107/var(--tw-text-opacity,1))}.hover\:text-cream:hover{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.hover\:text-forest:hover{--tw-text-opacity:1;color:rgb(35 55 46/var(--tw-text-opacity,1))}.hover\:text-ink:hover{--tw-text-opacity:1;color:rgb(22 22 20/var(--tw-text-opacity,1))}.hover\:text-matte:hover{--tw-text-opacity:1;color:rgb(20 20 18/var(--tw-text-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-copper\/50:focus{--tw-ring-color:hsla(26,43%,59%,.5)}.group:hover .group-hover\:translate-y-0\.5{--tw-translate-y:0.125rem}.group:hover .group-hover\:scale-\[1\.03\],.group:hover .group-hover\:translate-y-0\.5{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.03\]{--tw-scale-x:1.03;--tw-scale-y:1.03}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width:640px){.sm\:mb-10{margin-bottom:2.5rem}.sm\:mb-12{margin-bottom:3rem}.sm\:mb-14{margin-bottom:3.5rem}.sm\:mb-16{margin-bottom:4rem}.sm\:mt-10{margin-top:2.5rem}.sm\:mt-12{margin-top:3rem}.sm\:mt-14{margin-top:3.5rem}.sm\:mt-4{margin-top:1rem}.sm\:h-20{height:5rem}.sm\:w-20{width:5rem}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:gap-10{gap:2.5rem}.sm\:gap-8{gap:2rem}.sm\:self-auto{align-self:auto}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:p-9{padding:2.25rem}.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-12{padding-top:3rem;padding-bottom:3rem}.sm\:py-28{padding-top:7rem;padding-bottom:7rem}.sm\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.sm\:pb-16{padding-bottom:4rem}.sm\:pb-24{padding-bottom:6rem}.sm\:pt-14{padding-top:3.5rem}.sm\:pt-16{padding-top:4rem}.sm\:pt-20{padding-top:5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-6{grid-column:span 6/span 6}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:gap-10{gap:2.5rem}.lg\:gap-16{gap:4rem}.lg\:px-12{padding-left:3rem;padding-right:3rem}.lg\:pb-32{padding-bottom:8rem}.lg\:pt-28{padding-top:7rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-5xl{font-size:3rem;line-height:1}.lg\:text-\[2\.75rem\]{font-size:2.75rem}.lg\:text-\[2\.85rem\]{font-size:2.85rem}}@media (min-width:1280px){.xl\:flex{display:flex}.xl\:hidden{display:none}.xl\:px-9{padding-left:2.25rem;padding-right:2.25rem}}</style>
+.lang-toggle{
+  border:1px solid currentColor;
+  background:transparent;
+  color:inherit;
+  border-radius:999px;
+  padding:7px 10px;
+  cursor:pointer;
+  font-size:10px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  opacity:.78;
+}
+.lang-toggle:hover{opacity:1}
 
-  <style>
-    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background-color: #141412; color: #F4F1EA; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
-    h1, h2, h3, h4, .font-editorial { font-family: 'Newsreader', Georgia, serif; line-height: 1.2; letter-spacing: -0.015em; }
-    .eyebrow { font-family: 'Inter', sans-serif; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; }
-    .hairline-light { border-color: rgba(20, 20, 18, 0.14); }
-    .hairline-dark { border-color: rgba(244, 241, 234, 0.12); }
-    .editorial-input { background: transparent; border: none; border-bottom: 1px solid rgba(244, 241, 234, 0.28); color: #F4F1EA; padding: 0.75rem 0; width: 100%; font-size: 0.95rem; border-radius: 0; transition: border-color 0.2s ease; }
-    .editorial-input:focus { outline: none; border-bottom-color: #C4926B; }
-    .editorial-input::placeholder { color: rgba(244, 241, 234, 0.38); }
-    .editorial-select option { background-color: #23372E; color: #F4F1EA; }
-    .fade-swap { animation: fadeSwap 0.3s ease-out; }
-    @keyframes fadeSwap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
-    details summary { list-style: none; cursor: pointer; }
-    details summary::-webkit-details-marker { display: none; }
-    details[open] .faq-plus { transform: rotate(45deg); }
-    .faq-plus { transition: transform 0.2s ease; }
-    .feature-list li { position: relative; padding-left: 1.1rem; }
-    .feature-list li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 9999px; background: #C4926B; }
+.hero{
+  position:relative;
+  min-height:100svh;
+  overflow:hidden;
+  background:#2b2c31;
+  color:#fff;
+}
+.hero video{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center center;
+  filter:grayscale(1) contrast(1.08) brightness(.82);
+  transform:translateX(14vw) scale(1.08);
+  transition:opacity 1.25s ease;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(90deg,rgba(0,0,0,.68) 0%,rgba(0,0,0,.38) 42%,rgba(0,0,0,.08) 68%,transparent 82%),
+    linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.35));
+  transition:opacity 1.2s ease;
+}
+.hero-fade{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:#2b2c31;
+  opacity:0;
+  pointer-events:none;
+  transition:opacity 1.25s ease;
+}
 
-    /* Hero */
-    .hero-bg { background: radial-gradient(120% 90% at 80% 40%, #23372E 0%, #172B24 45%, #0E1E1A 100%); }
-    .hero-rings { position:absolute; right:-18%; top:50%; width:1100px; height:1100px; transform:translateY(-50%); border-radius:9999px; pointer-events:none;
-      background: repeating-radial-gradient(circle at center, rgba(244,241,234,0.045) 0 1px, transparent 1px 46px);
-      -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 70%); mask-image: radial-gradient(circle, #000 35%, transparent 70%); }
-    .hero-title-main { font-size: clamp(2.75rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -0.025em; }
-    .hero-title-main em { font-style: italic; padding-right: 0.06em; }
-    .hero-title-sub { font-size: clamp(1.3rem, 2.2vw, 2rem); line-height: 1.22; letter-spacing: -0.015em; text-wrap: balance; }
-    @media (min-width: 640px) and (max-width: 1023px) { .hero-title-main { font-size: 4.5rem; } .hero-title-sub { font-size: 1.7rem; } .hero-shot { max-width: 680px; margin: 0 auto; } }
-    @media (min-width: 1024px) { .hero-shot { margin-right: -2rem; } }
-    @media (min-width: 1280px) { .hero-shot { margin-right: -5rem; } }
-    .planx { text-transform: none; letter-spacing: 0.03em; }
-    .planx-x { font-weight: 600; }
-  </style>
+.sound-toggle{
+  position:absolute;
+  z-index:4;
+  right:6vw;
+  bottom:118px;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  border:1px solid rgba(255,255,255,.48);
+  border-radius:999px;
+  padding:9px 13px 9px 10px;
+  background:rgba(20,21,23,.28);
+  color:#fff;
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  cursor:pointer;
+  font:inherit;
+  font-size:9px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  transition:opacity .25s ease,background .25s ease,border-color .25s ease;
+}
+.sound-toggle:hover{
+  background:rgba(20,21,23,.48);
+  border-color:rgba(255,255,255,.8);
+}
+.sound-toggle[aria-pressed="true"]{
+  background:rgba(255,255,255,.12);
+  border-color:rgba(255,255,255,.82);
+}
+.sound-icon{
+  position:relative;
+  width:18px;
+  height:18px;
+  display:grid;
+  place-items:center;
+}
+.sound-icon svg{
+  width:18px;
+  height:18px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.sound-toggle .sound-off-line{
+  opacity:1;
+  transition:opacity .2s ease;
+}
+.sound-toggle[aria-pressed="true"] .sound-off-line{opacity:0}
+
+.hero-inner{
+  position:relative;
+  z-index:2;
+  min-height:100svh;
+  padding:110px 6vw 54px;
+  display:grid;
+  align-content:end;
+}
+.hero-kicker{
+  margin-bottom:22px;
+  font-size:11px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  opacity:.76;
+}
+.hero h1{
+  margin:0;
+  max-width:760px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(56px,7.5vw,122px);
+  line-height:.83;
+  font-weight:400;
+  letter-spacing:-.055em;
+}
+.hero-bottom{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+  margin-top:34px;
+  padding-top:22px;
+  border-top:1px solid rgba(255,255,255,.3);
+}
+.hero-bottom p{
+  margin:0;
+  max-width:520px;
+  font-size:17px;
+  line-height:1.55;
+  opacity:.86;
+}
+.scroll{
+  justify-self:end;
+  align-self:end;
+  display:flex;
+  gap:12px;
+  align-items:center;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+}
+.scroll::before{content:"";width:54px;height:1px;background:#fff}
+.hero-bottom .hero-lead{max-width:600px}
+.hero-actions{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.hero-cta{display:inline-flex;padding:15px 26px;border:1px solid #fff;border-radius:999px;background:#fff;color:#141414;font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.25s}
+.hero-cta:hover{background:transparent;color:#fff}
+
+.marquee{
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:var(--paper);
+}
+.marquee-track{
+  width:max-content;
+  display:flex;
+  gap:55px;
+  padding:18px 0;
+  animation:marquee 30s linear infinite;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+}
+.marquee-track span::after{
+  content:"✳";
+  margin-left:55px;
+  color:var(--accent);
+}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+.section{
+  position:relative;
+  padding:130px 6vw;
+  border-bottom:1px solid var(--line);
+}
+.section-grid{
+  display:grid;
+  grid-template-columns:minmax(160px,.65fr) 1.7fr;
+  gap:8vw;
+}
+.label{
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#5e5b54;
+}
+.display{
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(46px,6vw,92px);
+  line-height:.96;
+  letter-spacing:-.045em;
+  font-weight:400;
+}
+.intro{
+  margin:32px 0 0;
+  max-width:760px;
+  font-size:clamp(19px,2vw,28px);
+  line-height:1.45;
+  color:#464541;
+}
+
+.services{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  margin-top:70px;
+}
+.service{
+  min-height:285px;
+  padding:26px 28px 34px 0;
+  border-top:1px solid var(--ink);
+  display:grid;
+  grid-template-rows:24px minmax(106px,auto) 1fr;
+  align-content:start;
+}
+.service:nth-child(odd){margin-right:30px}
+.service:nth-child(even){padding-left:30px}
+.service h3{
+  margin:0;
+  min-height:3.15em;
+  align-self:start;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(30px,3vw,48px);
+  line-height:1.05;
+  font-weight:400;
+}
+.service p{
+  margin:18px 0 0;
+  max-width:430px;
+  color:var(--muted);
+  line-height:1.6;
+}
+.service .num{
+  font-size:11px;
+  letter-spacing:.15em;
+  color:var(--accent);
+}
+
+.dark{
+  background:var(--ink);
+  color:var(--paper);
+}
+.dark .label,.dark .intro{color:#c8c4bb}
+.signal{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:1.3fr .7fr;
+  gap:25px;
+}
+.signal-stage{
+  min-height:520px;
+  position:relative;
+  overflow:hidden;
+  background:#0c0c0c;
+  border:1px solid rgba(255,255,255,.16);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:30px;
+  padding:40px;
+}
+.signal-stage::before,
+.signal-stage::after{
+  content:"";
+  position:absolute;
+  inset:0;
+}
+.signal-stage::before{
+  background:
+    repeating-linear-gradient(90deg,transparent 0 74px,rgba(255,255,255,.07) 75px),
+    repeating-linear-gradient(0deg,transparent 0 74px,rgba(255,255,255,.07) 75px);
+}
+.demo-head{position:relative;z-index:1}
+.demo-tag{
+  display:inline-block;
+  margin-bottom:16px;
+  padding:6px 12px;
+  border:1px solid rgba(255,255,255,.32);
+  border-radius:999px;
+  font-size:10px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:#f0c9a8;
+}
+.demo-title{
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(22px,2.6vw,30px);
+  font-weight:400;
+  color:#fff;
+}
+.demo-note{
+  margin:8px 0 0;
+  font-size:12px;
+  color:#948f86;
+}
+.chart-bars{
+  position:relative;
+  z-index:1;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.bar-row{
+  display:grid;
+  grid-template-columns:84px 1fr 46px;
+  align-items:center;
+  gap:14px;
+  font-size:12px;
+  color:#d8d4cb;
+}
+.bar-track{
+  height:9px;
+  border-radius:999px;
+  background:rgba(255,255,255,.1);
+  overflow:hidden;
+}
+.bar-fill{
+  height:100%;
+  border-radius:999px;
+  background:linear-gradient(90deg,#8f4f39,#e8b08c);
+}
+.bar-row span:last-child{text-align:right;color:#fff}
+.demo-cta{
+  position:relative;
+  z-index:1;
+  align-self:flex-start;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-top:8px;
+  padding:12px 18px;
+  border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;
+  font-size:11px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:#fff;
+  transition:.25s;
+}
+.demo-cta:hover{background:#fff;color:var(--ink);border-color:#fff}
+.demo-ctas{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.demo-ctas .demo-cta{margin-top:0}
+.demo-ctas{gap:26px}
+.demo-item{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.demo-cap{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c8c4bb}
+.signal-copy{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:34px;
+  border:1px solid rgba(255,255,255,.16);
+}
+.metric{
+  padding:20px 0;
+  border-top:1px solid rgba(255,255,255,.2);
+}
+.metric strong{
+  display:block;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:42px;
+  font-weight:400;
+}
+.metric span{
+  font-size:12px;
+  color:#aaa79f;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+}
+
+.process{
+  margin-top:70px;
+  display:grid;
+  gap:0;
+}
+.step{
+  display:grid;
+  grid-template-columns:90px 1fr minmax(220px,.55fr);
+  gap:24px;
+  align-items:center;
+  padding:27px 0;
+  border-top:1px solid var(--line);
+}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .n{color:var(--accent);font-size:11px;letter-spacing:.16em}
+.start-cta{display:inline-flex;margin-top:40px;padding:15px 26px;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:.25s}
+.start-cta:hover{background:transparent;color:var(--ink)}
+.step h3{
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(28px,3vw,48px);
+  font-weight:400;
+}
+.step p{margin:0;color:var(--muted);line-height:1.5}
+
+.experience{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  margin-top:70px;
+  border-top:1px solid var(--ink);
+}
+.exp{
+  min-height:260px;
+  padding:24px 24px 24px 0;
+  border-right:1px solid var(--line);
+}
+.exp:not(:first-child){padding-left:24px}
+.exp:last-child{border-right:0}
+.exp h3{
+  margin:0 0 34px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:32px;
+  font-weight:400;
+}
+.exp p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+
+.insights{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:70px;
+}
+.insight{
+  min-height:0;
+  padding:22px 0 0;
+  border:0;
+  border-top:1px solid var(--ink);
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  transition:.25s ease;
+}
+
+.insight .tag{
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  color:var(--accent);
+}
+.insight h3{
+  margin:18px 0 16px;
+  min-height:4.2em;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:34px;
+  line-height:1.05;
+  font-weight:400;
+}
+.insight p{margin:0;color:var(--muted);line-height:1.5}
+
+
+.about-wrap{
+  display:grid;
+  grid-template-columns:minmax(300px,.82fr) 1.18fr;
+  gap:7vw;
+  align-items:start;
+}
+.about-left{
+  display:flex;
+  flex-direction:column;
+  gap:96px;
+}
+.about-portrait{
+  margin:0;
+  position:relative;
+  overflow:hidden;
+  min-height:680px;
+  background:#252725;
+}
+.about-portrait img{
+  width:100%;
+  height:100%;
+  min-height:680px;
+  object-fit:cover;
+  object-position:center 34%;
+  filter:grayscale(1) contrast(1.04);
+}
+.about-portrait::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);
+  pointer-events:none;
+}
+.about-copy .display{
+  max-width:760px;
+}
+.about-quote{
+  margin:34px 0 28px;
+  max-width:820px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(27px,3vw,44px);
+  line-height:1.16;
+  letter-spacing:-.025em;
+}
+.about-body{
+  max-width:760px;
+  font-size:17px;
+  line-height:1.72;
+  color:#4d4b46;
+}
+.about-body p{margin:0 0 18px}
+.about-facts{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:34px;
+}
+.about-facts span{
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:10px 14px;
+  font-size:10px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+@media(max-width:900px){
+  .sound-toggle{right:20px;bottom:auto;top:88px}
+  .about-wrap{grid-template-columns:1fr;gap:44px}
+  .about-left{gap:36px}
+  .about-portrait,.about-portrait img{min-height:520px}
+}
+
+.contact{
+  min-height:85svh;
+  display:grid;
+  place-items:center;
+  padding:100px 6vw;
+  text-align:center;
+  background:var(--contact);
+  color:#fff;
+}
+.contact h2{
+  max-width:1000px;
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(52px,8vw,128px);
+  line-height:.88;
+  letter-spacing:-.05em;
+  font-weight:400;
+}
+.contact p{
+  max-width:580px;
+  margin:32px auto 0;
+  font-size:18px;
+  line-height:1.55;
+}
+.contact a{
+  display:inline-flex;
+  margin-top:36px;
+  padding:15px 24px;
+  border:1px solid #fff;
+  border-radius:999px;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  transition:.25s;
+}
+.contact a:hover{background:#fff;color:var(--contact)}
+.contact{text-align:left;place-items:initial;align-content:center}
+.contact-wrap{width:100%;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start}
+.contact .contact-intro h2{font-size:clamp(44px,5.4vw,84px);max-width:none}
+.contact .contact-intro p{margin:28px 0 0;max-width:480px}
+.contact-links{display:grid;gap:0;margin-top:44px;border-top:1px solid rgba(255,255,255,.3)}
+.contact .contact-links a{display:flex;flex-direction:column;gap:6px;margin:0;padding:20px 0;border:0;border-bottom:1px solid rgba(255,255,255,.3);border-radius:0;text-transform:none;letter-spacing:0;font-size:inherit}
+.contact .contact-links a:hover{background:none;color:#fff}
+.contact-links small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.contact-links strong{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(24px,2.4vw,34px);transition:transform .25s}
+.contact .contact-links a:hover strong{transform:translateX(6px)}
+.contact-form{margin:0;text-align:left;padding-top:8px}
+@media(max-width:900px){.contact-wrap{grid-template-columns:1fr;gap:56px}}
+.contact-form .hp{display:none}
+.cf-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}
+.cf-field{display:flex;flex-direction:column;gap:8px}
+.cf-field span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.cf-wide{grid-column:1/-1}
+.cf-field input,.cf-field select,.cf-field textarea{
+  width:100%;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.45);
+  color:#fff;font:inherit;font-size:16px;padding:8px 0;border-radius:0;outline:none;resize:vertical}
+.cf-field select{appearance:none;-webkit-appearance:none;cursor:pointer;
+  background-image:linear-gradient(45deg,transparent 50%,#fff 50%),linear-gradient(135deg,#fff 50%,transparent 50%);
+  background-position:calc(100% - 12px) 55%,calc(100% - 7px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.cf-field select option{color:var(--ink)}
+.cf-field input:focus,.cf-field select:focus,.cf-field textarea:focus{border-bottom-color:#fff}
+.cf-field input.invalid,.cf-field textarea.invalid{border-bottom-color:#f0b9a4}
+.cf-consent{display:flex;gap:10px;align-items:flex-start;margin-top:26px;font-size:13px;opacity:.9;cursor:pointer}
+.cf-consent input{margin:2px 0 0;width:16px;height:16px;accent-color:#fff;flex:0 0 auto}
+.cf-consent.invalid{color:#f0b9a4}
+.contact .cf-consent a{display:inline;margin:0;padding:0;border:0;border-radius:0;font-size:inherit;text-transform:none;letter-spacing:0;text-decoration:underline;text-underline-offset:3px}
+.contact .cf-consent a:hover{background:none;color:#fff}
+.cf-submit{display:inline-flex;margin-top:24px;padding:15px 24px;border:1px solid #fff;border-radius:999px;background:transparent;color:#fff;
+  font-size:11px;text-transform:uppercase;letter-spacing:.16em;cursor:pointer;transition:.25s}
+.cf-submit:hover{background:#fff;color:var(--contact)}
+.cf-submit[disabled]{opacity:.6;cursor:wait}
+.cf-status{margin:16px 0 0!important;font-size:15px!important;min-height:1.4em}
+.contact .cf-alt{margin-top:26px;font-size:14px;opacity:.8}
+.contact .cf-phone{margin:28px auto 0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:baseline;justify-content:center;gap:14px;flex-wrap:wrap}
+.contact .cf-phone span{opacity:.75}
+.contact .cf-phone a{display:inline;margin:0;padding:0;border:0;border-radius:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(28px,3.4vw,40px);letter-spacing:.01em;text-transform:none}
+.contact .cf-phone a:hover{background:none;color:#fff;text-decoration:underline;text-underline-offset:6px}
+.contact a.cf-mail{display:inline;margin:0;padding:0;border:0;border-radius:0;font-size:inherit;text-transform:none;letter-spacing:0;border-bottom:1px solid rgba(255,255,255,.5)}
+.contact a.cf-mail:hover{background:none;color:#fff;border-bottom-color:#fff}
+@media(max-width:700px){.cf-grid{grid-template-columns:1fr}}
+
+footer{
+  gap:14px 30px;flex-wrap:wrap;
+  display:flex;
+  justify-content:space-between;
+  padding:24px 6vw 30px;
+  background:var(--ink);
+  color:#9d9a93;
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.13em;
+}
+
+.reveal{
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.reveal.visible{opacity:1;transform:none}
+
+@media(min-width:601px){
+  html[lang="en"] .hero h1{max-width:900px}
+}
+
+@media(min-width:901px){
+  .hero video{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 22%);mask-image:linear-gradient(90deg,transparent 0%,#000 22%)}
+}
+
+@media(max-width:900px){
+  .hero video{object-position:center center;transform:scale(1.08)}
+  .site-header{padding:18px 20px}
+  .nav a:not(:last-child){display:none}
+  .hero-inner{padding:100px 20px 34px}
+  .hero-bottom{grid-template-columns:1fr}
+  .scroll{justify-self:start}
+  .section{padding:90px 20px}
+  .section-grid{grid-template-columns:1fr;gap:30px}
+  .services,.signal,.experience,.insights{grid-template-columns:1fr}
+  .service:nth-child(odd){margin-right:0}
+  .service:nth-child(even){padding-left:0}
+  .service h3{min-height:0}
+  .insight h3{min-height:0}
+  .signal-stage{min-height:360px}
+  .step{grid-template-columns:48px 1fr}
+  .step p{grid-column:2}
+  .exp{border-right:0;border-bottom:1px solid var(--line);padding:24px 0!important}
+  footer{flex-direction:column;gap:10px}
+}
+.hero-inner>*{min-width:0}
+.hero h1,.display,.contact h2{overflow-wrap:break-word;hyphens:manual}
+@media(max-width:600px){
+  .hero h1{font-size:clamp(40px,12vw,56px);line-height:.9}
+  .hero-kicker{letter-spacing:.14em;line-height:1.6}
+  .hero-bottom p{font-size:16px}
+  .hero-actions{gap:18px}
+  .display{font-size:clamp(36px,10.5vw,46px)}
+  .contact .contact-intro h2{font-size:clamp(38px,11vw,52px)}
+}
+
+.to-top{position:fixed;right:24px;bottom:24px;z-index:60;width:54px;height:54px;border:0;border-radius:50%;padding:0;background:#141414;color:#f5f2eb;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.22);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s ease,transform .3s ease,visibility .3s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.to-top .ring-bg{fill:none;stroke:rgba(245,242,235,.18);stroke-width:2.5}
+.to-top .ring{fill:none;stroke:#e8b08c;stroke-width:2.5;stroke-linecap:round;transition:stroke-dashoffset .1s linear}
+.to-top .arrow{position:relative;display:grid;place-items:center;width:100%;height:100%}
+.to-top .arrow svg{position:static;width:18px;height:18px;transform:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.to-top:hover{background:#2a2a2a}
+.to-top:focus-visible{outline:2px solid #e8b08c;outline-offset:3px}
+@media(max-width:600px){.to-top{right:16px;bottom:16px;width:48px;height:48px}}
+.faq{margin-top:56px;border-top:1px solid var(--ink)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(21px,2.1vw,28px);line-height:1.25}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";flex:0 0 auto;font-family:Inter,Arial,sans-serif;font-size:26px;font-weight:300;color:var(--accent);transition:transform .25s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item p{margin:0 0 26px;max-width:720px;color:var(--muted);line-height:1.65;font-size:16px}
+.art-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:64px}
+.art-card{display:flex;flex-direction:column;text-decoration:none;border-top:1px solid var(--ink);padding-top:22px;transition:.25s}
+.art-card .tag{font-size:10px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent)}
+.art-card h3{margin:16px 0 14px;font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(25px,2.4vw,32px);line-height:1.1}
+.art-card p{margin:0 0 22px;color:var(--muted);line-height:1.55;font-size:15px}
+.art-card .go{margin-top:auto;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.art-card:hover h3{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.art-card:hover .go{color:var(--accent)}
+.art-all{display:inline-block;margin-top:44px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:4px}
+.art-all:hover{color:var(--accent);border-color:var(--accent)}
+@media(max-width:900px){.art-grid{grid-template-columns:1fr;gap:36px}}
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ce face un consultant media independent?", "acceptedAnswer": {"@type": "Answer", "text": "Te ajut să iei decizii media mai bune. Analizez strategia, planurile media și rezultatele campaniilor pornind de la obiectivele tale de business. Spre deosebire de o agenție, nu cumpăr și nu vând spațiu media, așa că recomandările mele nu depind de cât de mare este bugetul investit."}}, {"@type": "Question", "name": "Care e diferența față de o agenție media?", "acceptedAnswer": {"@type": "Answer", "text": "Agenția planifică și cumpără media în numele tău. Eu nu înlocuiesc agenția: pot lucra alături de ea sau pot evalua independent ce propune. Mulți clienți apelează la mine ca la o a doua opinie înaintea unei decizii importante."}}, {"@type": "Question", "name": "Ce tipuri de proiecte faci?", "acceptedAnswer": {"@type": "Answer", "text": "Evaluarea planurilor media înainte de lansare, analize post-buy după campanie, analize de audiență și de competiție, strategie media și dashboarduri care adună la un loc date din media, vânzări și research."}}, {"@type": "Question", "name": "Cu ce canale media lucrezi?", "acceptedAnswer": {"@type": "Answer", "text": "TV, radio, OOH și cinema, și mai ales televiziune, unde am cea mai multă experiență, inclusiv în măsurarea audiențelor. În proiectele integrate analizez și felul în care aceste canale lucrează împreună cu digitalul."}}, {"@type": "Question", "name": "Lucrezi doar cu companii mari?", "acceptedAnswer": {"@type": "Answer", "text": "Nu. Lucrez cu branduri care investesc în publicitate, indiferent de mărime. Pentru o companie cu buget mai mic, o evaluare independentă poate conta chiar mai mult, pentru că fiecare leu investit trebuie să aducă rezultate."}}, {"@type": "Question", "name": "Cât durează și cât costă o colaborare?", "acceptedAnswer": {"@type": "Answer", "text": "Depinde de proiect: de la evaluarea punctuală a unui plan media până la o colaborare pe termen lung. Primul pas este o discuție de 30 de minute, fără cost. După ea primești o propunere clară, cu ce analizez, în cât timp și la ce preț."}}, {"@type": "Question", "name": "Datele companiei mele rămân confidențiale?", "acceptedAnswer": {"@type": "Answer", "text": "Da. Datele primite de la clienți sunt folosite doar pentru proiectul respectiv și nu sunt făcute publice. Demo-urile de pe acest site folosesc exclusiv date fictive."}}]}</script>
 </head>
-<body class="overflow-x-hidden selection:bg-copper/30 selection:text-cream">
+<body>
+<header class="site-header">
+<a class="wordmark" href="#top">Florens Media</a>
+<nav class="nav">
+<a data-en="Services" data-ro="Servicii" href="#services">Servicii</a>
+<a data-en="Analysis" data-ro="Analiză" href="#intelligence">Analiză</a>
+<a data-en="Approach" data-ro="Abordare" href="#approach">Abordare</a>
+<a data-en="About" data-ro="Despre mine" href="#about">Despre mine</a>
+<a data-en="Articles" data-ro="Articole" href="#insights">Articole</a>
+<a data-en="Contact" data-ro="Contact" href="#contact">Contact</a>
+<button aria-label="Switch language to English" class="lang-toggle" type="button">EN</button>
+</nav>
+</header>
+<section class="hero" id="top">
+<video id="heroVideo" autoplay muted playsinline preload="auto">
+<source src="florens-home-flower.mp4" type="video/mp4"/>
+</video>
+<div aria-hidden="true" class="hero-fade"></div>
 
-  <!-- ===================== HEADER ===================== -->
-  <header class="sticky top-0 z-50 bg-[#0E1E1A]/95 backdrop-blur-md border-b hairline-dark">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-      <a href="#top" class="font-editorial text-sm sm:text-base tracking-[0.16em] uppercase text-cream hover:text-copper transition-colors whitespace-nowrap">
-        FLORENS MEDIA <span class="text-copper mx-1.5">·</span> <span class="planx">Plan<span class="planx-x">X</span></span>
-      </a>
-      <nav class="hidden xl:flex items-center gap-6 text-xs tracking-[0.12em] uppercase text-bodydark">
-        <a href="#module" class="hover:text-cream transition-colors">Module</a>
-        <a href="#securitate" class="hover:text-cream transition-colors">Securitate</a>
-        <a href="#instalare" class="hover:text-cream transition-colors">Instalare</a>
-        <a href="#testare" class="hover:text-cream transition-colors">Testare</a>
-        <a href="#contact" class="hover:text-cream transition-colors">Contact</a>
-        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="pl-6 border-l hairline-dark text-bodydark/75 hover:text-copper transition-colors whitespace-nowrap">← florensmedia.ro</a>
-      </nav>
-      <button id="mobileMenuBtn" type="button" aria-label="Deschide meniul" aria-expanded="false" class="xl:hidden p-2.5 rounded-full border border-cream/25 text-cream hover:border-copper transition-colors">
-        <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
-        <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" /></svg>
-      </button>
+<button class="sound-toggle" type="button" aria-label="Turn sound on" aria-pressed="false">
+  <span class="sound-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24">
+      <path d="M4 10v4h4l5 4V6l-5 4H4Z"></path>
+      <path d="M16 9.5c1.2 1.3 1.2 3.7 0 5"></path>
+      <path class="sound-off-line" d="M18.5 7.5 22 16.5"></path>
+    </svg>
+  </span>
+  <span class="sound-label">Sound on</span>
+</button>
+
+<div class="hero-inner">
+<div class="hero-kicker" data-en="20+ years of experience in offline media" data-ro="20+ ani de experiență în media offline">20+ ani de experiență în media offline</div>
+<h1 data-en="Better‑informed media decisions." data-ro="Decizii media mai bine fundamentate.">Decizii media mai bine fundamentate.</h1>
+<div class="hero-bottom">
+<p class="hero-lead" data-en="Independent media consultancy for companies that invest in advertising. I don't sell media and have no inventory to fill — I work only towards your objectives." data-ro="Consultanță media independentă pentru companiile care investesc în publicitate. Nu vând media și nu am inventar de ocupat — lucrez doar pentru obiectivele tale.">Consultanță media independentă pentru companiile care investesc în publicitate. Nu vând media și nu am inventar de ocupat — lucrez doar pentru obiectivele tale.</p>
+<div class="hero-actions">
+<a class="hero-cta" href="#contact" data-en="Let's talk" data-ro="Hai să discutăm">Hai să discutăm</a>
+<div class="scroll" data-en="Explore" data-ro="Explorează">Explorează</div>
+</div>
+</div>
+</div>
+</section>
+<div class="marquee">
+<div class="marquee-track">
+<span data-en="Media strategy" data-ro="Strategie media">Strategie media</span><span data-en="Audience intelligence" data-ro="Analiza audienței">Analiza audienței</span><span data-en="Competitive analysis" data-ro="Analiză competitivă">Analiză competitivă</span><span data-en="Campaign evaluation" data-ro="Evaluarea campaniilor">Evaluarea campaniilor</span><span data-en="Dashboards" data-ro="Dashboarduri">Dashboarduri</span><span data-en="Agency advisory" data-ro="Consultanță pentru relația cu agenția">Consultanță pentru relația cu agenția</span>
+<span data-en="Media strategy" data-ro="Strategie media">Strategie media</span><span data-en="Audience intelligence" data-ro="Analiza audienței">Analiza audienței</span><span data-en="Competitive analysis" data-ro="Analiză competitivă">Analiză competitivă</span><span data-en="Campaign evaluation" data-ro="Evaluarea campaniilor">Evaluarea campaniilor</span><span data-en="Dashboards" data-ro="Dashboarduri">Dashboarduri</span><span data-en="Agency advisory" data-ro="Consultanță pentru relația cu agenția">Consultanță pentru relația cu agenția</span>
+</div>
+</div>
+<section class="section" id="services">
+<div class="section-grid reveal">
+<div class="label" data-en="01 · How I can help" data-ro="01 · Cum te pot ajuta">01 · Cum te pot ajuta</div>
+<div>
+<h2 class="display" data-en="Independent consultancy for your media decisions." data-ro="Consultanță independentă pentru deciziile tale media.">Consultanță independentă pentru deciziile tale media.</h2>
+<p class="intro" data-en="From the first questions to the final results, I can support a single project or work alongside your team over the longer term." data-ro="De la primele întrebări până la evaluarea rezultatelor, pot interveni punctual sau pot lucra alături de echipa ta pe termen mai lung.">De la primele întrebări până la evaluarea rezultatelor, pot interveni punctual sau pot lucra alături de echipa ta pe termen mai lung.</p>
+<div class="services">
+<article class="service">
+<span class="num">01</span>
+<div><h3 data-en="Is your media budget being used as effectively as it could be?" data-ro="Bugetul de media este folosit cât mai bine?">Bugetul de media este folosit cât mai bine?</h3><p data-en="I review the strategy, channel mix and budget allocation to identify what can be improved. You get an independent view of your media decisions, whether you work with an agency or run campaigns in-house." data-ro="Analizez strategia, mixul de canale și distribuția investiției pentru a identifica ce poate fi îmbunătățit. Primești o perspectivă independentă asupra deciziilor media, indiferent dacă lucrezi cu o agenție sau gestionezi campaniile intern.">Analizez strategia, mixul de canale și distribuția investiției pentru a identifica ce poate fi îmbunătățit. Primești o perspectivă independentă asupra deciziilor media, indiferent dacă lucrezi cu o agenție sau gestionezi campaniile intern.</p></div>
+</article>
+<article class="service">
+<span class="num">02</span>
+<div><h3 data-en="Not sure which communication direction to take?" data-ro="Trebuie să alegi o direcție de comunicare?">Trebuie să alegi o direcție de comunicare?</h3><p data-en="I use category, consumer, audience and competitive data to define the target audience, the channels that fit and the level of media pressure needed. This analysis becomes the basis for the brief and the media plan." data-ro="Pornesc de la date despre categorie, consumatori, audiențe și competiție pentru a defini targetul, canalele potrivite și nivelul de presiune media. Analiza oferă baza pentru brief și planificare.">Pornesc de la date despre categorie, consumatori, audiențe și competiție pentru a defini targetul, canalele potrivite și nivelul de presiune media. Analiza oferă baza pentru brief și planificare.</p></div>
+</article>
+<article class="service">
+<span class="num">03</span>
+<div><h3 data-en="You've received a media plan. Does it meet your objectives?" data-ro="Ai primit un plan de media. Răspunde obiectivelor tale?">Ai primit un plan de media. Răspunde obiectivelor tale?</h3><p data-en="I assess the choice of channels, target audience, timing, formats and budget allocation. I can compare scenarios and flag risks or opportunities before the plan goes live." data-ro="Evaluez alegerea canalelor, targetul, perioadele de comunicare, formatele și distribuția bugetului. Pot compara scenarii și identifica riscuri sau oportunități înainte ca planul să intre în implementare.">Evaluez alegerea canalelor, targetul, perioadele de comunicare, formatele și distribuția bugetului. Pot compara scenarii și identifica riscuri sau oportunități înainte ca planul să intre în implementare.</p></div>
+</article>
+<article class="service">
+<span class="num">04</span>
+<div><h3 data-en="The campaign has run. What did it actually deliver?" data-ro="Campania a rulat. Ce ai obținut, dincolo de cifrele din raport?">Campania a rulat. Ce ai obținut, dincolo de cifrele din raport?</h3><p data-en="I analyse delivery, reach, frequency, media pressure and the contribution of each channel. I put the results in a competitive context and, where the data allows, relate them to changes in brand interest or sales." data-ro="Analizez livrarea campaniei, acoperirea, frecvența, presiunea media și contribuția fiecărui canal. Pun rezultatele în contextul competiției și, atunci când datele permit, le corelez cu evoluția interesului pentru brand sau a vânzărilor.">Analizez livrarea campaniei, acoperirea, frecvența, presiunea media și contribuția fiecărui canal. Pun rezultatele în contextul competiției și, atunci când datele permit, le corelez cu evoluția interesului pentru brand sau a vânzărilor.</p></div>
+</article>
+<article class="service">
+<span class="num">05</span>
+<div><h3 data-en="Plenty of data, but no clear picture?" data-ro="Ai multe date, dar nu și o imagine clară?">Ai multe date, dar nu și o imagine clară?</h3><p data-en="I build analyses and dashboards that bring together media, sales, distribution, digital and research data. They don't just gather the numbers in one place: they show what is happening, where the gaps are and what is worth watching next." data-ro="Construiesc analize și dashboarduri care reunesc informații din media, vânzări, distribuție, digital și research. Nu doar centralizează cifrele, ci arată ce se întâmplă, unde apar diferențele și ce merită urmărit mai departe.">Construiesc analize și dashboarduri care reunesc informații din media, vânzări, distribuție, digital și research. Nu doar centralizează cifrele, ci arată ce se întâmplă, unde apar diferențele și ce merită urmărit mai departe.</p></div>
+</article>
+<article class="service">
+<span class="num">06</span>
+<div><h3 data-en="Need support coordinating your media activity?" data-ro="Ai nevoie de sprijin pentru coordonarea activității de media?">Ai nevoie de sprijin pentru coordonarea activității de media?</h3><p data-en="I can work alongside your team on briefs, proposal reviews, agency coordination and implementation follow-up. Support can cover a single key campaign or continue on an ongoing basis." data-ro="Pot lucra alături de echipa ta pentru pregătirea brief-urilor, evaluarea propunerilor, coordonarea agențiilor și urmărirea implementării. Sprijinul poate fi punctual, pentru o campanie importantă, sau continuu.">Pot lucra alături de echipa ta pentru pregătirea brief-urilor, evaluarea propunerilor, coordonarea agențiilor și urmărirea implementării. Sprijinul poate fi punctual, pentru o campanie importantă, sau continuu.</p></div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="section dark" id="intelligence">
+<div class="section-grid reveal">
+<div class="label" data-en="02 · Dashboards" data-ro="02 · Dashboarduri">02 · Dashboarduri</div>
+<div>
+<h2 class="display" data-en="From fragmented data to a clear basis for decisions." data-ro="Din date fragmentate, o bază clară pentru decizie.">Din date fragmentate, o bază clară pentru decizie.</h2>
+<p class="intro" data-en="Using the data and research available, I build tailored analyses and dashboards around the business question and the indicators that matter for each project." data-ro="Lucrez cu datele și sursele de research disponibile pentru a construi analize și dashboarduri personalizate, pornind de la întrebarea de business și de la indicatorii relevanți pentru fiecare proiect.">Lucrez cu datele și sursele de research disponibile pentru a construi analize și dashboarduri personalizate, pornind de la întrebarea de business și de la indicatorii relevanți pentru fiecare proiect.</p>
+<div class="signal">
+<div class="signal-stage">
+<div class="demo-head">
+<span class="demo-tag" data-en="Demo · illustrative data" data-ro="Demo · date ilustrative">Demo · date ilustrative</span>
+<h3 class="demo-title" data-en="Post-buy — channel mix" data-ro="Post-buy — mix pe canale">Post-buy — mix pe canale</h3>
+<p class="demo-note" data-en="Sample post-buy report for a fictional campaign. All figures are illustrative." data-ro="Exemplu de raport post-buy pentru o campanie fictivă. Cifrele sunt fictive.">Exemplu de raport post-buy pentru o campanie fictivă. Cifrele sunt fictive.</p>
+</div>
+<div class="chart-bars">
+<div class="bar-row"><span>Pro TV</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span>34%</span></div>
+<div class="bar-row"><span>Antena 1</span><div class="bar-track"><div class="bar-fill" style="width:71%"></div></div><span>24%</span></div>
+<div class="bar-row"><span>Kanal D</span><div class="bar-track"><div class="bar-fill" style="width:53%"></div></div><span>18%</span></div>
+<div class="bar-row"><span>Digi 24</span><div class="bar-track"><div class="bar-fill" style="width:41%"></div></div><span>14%</span></div>
+<div class="bar-row"><span data-en="Other channels" data-ro="Alte canale">Alte canale</span><div class="bar-track"><div class="bar-fill" style="width:29%"></div></div><span>10%</span></div>
+</div>
+</div>
+<div class="signal-copy">
+<div class="label" data-en="Demo · Key figures" data-ro="Demo · Cifre-cheie">Demo · Cifre-cheie</div>
+<div>
+<div class="metric"><strong>418</strong><span data-en="Total GRP (30″) — demo week" data-ro="Total GRP (30″) — săpt. demo">Total GRP (30″) — săpt. demo</span></div>
+<div class="metric"><strong>71%</strong><span data-en="Reach 1+ — demo" data-ro="Reach 1+ — demo">Reach 1+ — demo</span></div>
+<div class="metric"><strong>5.2×</strong><span data-en="Average frequency — demo" data-ro="Frecvență medie — demo">Frecvență medie — demo</span></div>
+</div>
+</div>
+</div>
+<div class="demo-ctas">
+<div class="demo-item"><span class="demo-cap" data-en="Post-buy report" data-ro="Raport post-buy">Raport post-buy</span><a class="demo-cta" href="florens-postbuy-demo.html" target="_blank" rel="noopener" data-en="Open demo 1 ↗" data-ro="Deschide demo 1 ↗">Deschide demo 1 ↗</a></div>
+<div class="demo-item"><span class="demo-cap" data-en="TV audiences" data-ro="Audiențe TV">Audiențe TV</span><a class="demo-cta" href="florens-demo-dashboard.html" target="_blank" rel="noopener" data-en="Open demo 2 ↗" data-ro="Deschide demo 2 ↗">Deschide demo 2 ↗</a></div>
+<div class="demo-item"><span class="demo-cap" data-en="Category monitoring · access on request" data-ro="Monitorizare categorie · acces la cerere">Monitorizare categorie · acces la cerere</span><a class="demo-cta" href="florens-dashboard-medicamente.html" target="_blank" rel="noopener" data-en="Open demo 3 ↗" data-ro="Deschide demo 3 ↗">Deschide demo 3 ↗</a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="approach">
+<div class="section-grid reveal">
+<div class="label" data-en="03 · How I work" data-ro="03 · Cum lucrez">03 · Cum lucrez</div>
+<div>
+<h2 class="display" data-en="I don't jump to solutions before I understand the question." data-ro="Nu mă grăbesc cu soluția înainte să înțeleg bine întrebarea.">Nu mă grăbesc cu soluția înainte să înțeleg bine întrebarea.</h2>
+<div class="process">
+<div class="step"><span class="n">01</span><h3 data-en="Understand" data-ro="Înțeleg">Înțeleg</h3><p data-en="Objective, context, constraints, pressures and the decisions that need to be made." data-ro="Obiectiv, context, limitări, presiuni și decizii care trebuie luate.">Obiectiv, context, limitări, presiuni și decizii care trebuie luate.</p></div>
+<div class="step"><span class="n">02</span><h3 data-en="Question" data-ro="Clarific">Clarific</h3><p data-en="I challenge assumptions and separate the real problem from its symptoms." data-ro="Verific presupunerile și separ problema reală de simptome.">Verific presupunerile și separ problema reală de simptome.</p></div>
+<div class="step"><span class="n">03</span><h3 data-en="Model" data-ro="Construiesc">Construiesc</h3><p data-en="I build scenarios and alternatives and weigh their commercial implications." data-ro="Construiesc scenarii, alternative și implicații comerciale.">Construiesc scenarii, alternative și implicații comerciale.</p></div>
+<div class="step"><span class="n">04</span><h3 data-en="Measure" data-ro="Măsor">Măsor</h3><p data-en="I define what should be measured and how results should be interpreted." data-ro="Stabilesc ce trebuie urmărit și cum trebuie interpretate rezultatele.">Stabilesc ce trebuie urmărit și cum trebuie interpretate rezultatele.</p></div>
+<div class="step"><span class="n">05</span><h3 data-en="Improve" data-ro="Îmbunătățesc">Îmbunătățesc</h3><p data-en="I turn findings into practical actions for the next decision." data-ro="Transform observațiile în acțiuni concrete pentru următoarea decizie.">Transform observațiile în acțiuni concrete pentru următoarea decizie.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-wrap reveal">
+    <div class="about-left">
+      <div class="label" data-en="04 · Meet Nicoleta" data-ro="04 · Despre Nicoleta">04 · Despre Nicoleta</div>
+      <figure class="about-portrait">
+        <img src="nicoleta-florens-monochrome.png" alt="Nicoleta, founder of Florens Media"/>
+      </figure>
     </div>
-    <div id="mobileMenu" class="hidden xl:hidden bg-charcoal border-t hairline-dark">
-      <div class="px-6 py-6 flex flex-col gap-3 text-xs tracking-[0.14em] uppercase text-bodydark">
-        <a href="#module" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Module</a>
-        <a href="#securitate" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Securitate</a>
-        <a href="#instalare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Instalare</a>
-        <a href="#testare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Testare</a>
-        <a href="#contact" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Contact</a>
-        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="py-2.5 text-copper">← florensmedia.ro</a>
+    <div class="about-copy">
+      <h2 class="display" data-en="A perspective shaped by more than 20 years in media." data-ro="O perspectivă construită în peste 20 de ani de experiență în media.">O perspectivă construită în peste 20 de ani de experiență în media.</h2>
+      <blockquote class="about-quote" data-en="Data only becomes useful once you put it in context." data-ro="Datele devin utile atunci când sunt puse în context.">Datele devin utile atunci când sunt puse în context.</blockquote>
+      <div class="about-body">
+        <p data-en="In more than 20 years in media, I have worked on different sides of the industry: research, media agency, media owner and, more recently, client-side. I started out in media research, in TV audience measurement, as part of the team that set up Romania's first TV audience panel. That is where my experience with audience data comes from, and especially with television — the medium I know best." data-ro="În peste 20 de ani de experiență în media, am lucrat din perspective diferite ale industriei: research, agenție media, media owner și, mai recent, de partea clientului. Mi-am început cariera în media research, în măsurarea audiențelor TV, ca parte din echipa care a dezvoltat primul panel TV din România. De aici vine experiența mea cu datele de audiență și, mai ales, cu televiziunea — zona media pe care o cunosc în profunzime.">În peste 20 de ani de experiență în media, am lucrat din perspective diferite ale industriei: research, agenție media, media owner și, mai recent, de partea clientului. Mi-am început cariera în media research, în măsurarea audiențelor TV, ca parte din echipa care a dezvoltat primul panel TV din România. De aici vine experiența mea cu datele de audiență și, mai ales, cu televiziunea — zona media pe care o cunosc în profunzime.</p>
+        <p data-en="My experience covers TV, radio, OOH and cinema. In integrated projects, I also consider how these channels work alongside digital. I have worked on brands in FMCG, retail, pharma, services and many other categories. Every project starts from the client's objective and context, not from a standard media formula. Florens Media brings all of this together: strategy, research, analysis and independent advice." data-ro="Experiența mea acoperă TV, radio, OOH și cinema. În proiectele integrate, analizez aceste canale și în relație cu digitalul. Am lucrat pentru branduri și proiecte din FMCG, retail, pharma, servicii și multe alte categorii. Fiecare proiect pornește de la obiectivul și contextul clientului, nu de la o rețetă media prestabilită. Florens Media aduce împreună această experiență în strategie, research, analiză și consultanță independentă.">Experiența mea acoperă TV, radio, OOH și cinema. În proiectele integrate, analizez aceste canale și în relație cu digitalul. Am lucrat pentru branduri și proiecte din FMCG, retail, pharma, servicii și multe alte categorii. Fiecare proiect pornește de la obiectivul și contextul clientului, nu de la o rețetă media prestabilită. Florens Media aduce împreună această experiență în strategie, research, analiză și consultanță independentă.</p>
       </div>
-    </div>
-  </header>
-
-  <!-- ===================== HERO ===================== -->
-  <section id="top" class="hero-bg relative overflow-hidden text-cream">
-    <div class="hero-rings" aria-hidden="true"></div>
-    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-14 pb-20 sm:pt-20 sm:pb-24 lg:pt-28 lg:pb-32">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-10 items-center">
-
-        <!-- Text -->
-        <div class="lg:col-span-6">
-          <p class="eyebrow text-copper mb-8 sm:mb-10">
-            SOFTWARE DE PLANNING TV &amp; RADIO
-          </p>
-
-          <h1 class="font-editorial font-normal text-cream">
-            <span class="hero-title-main block">De la&nbsp;brief <span class="whitespace-nowrap">la&nbsp;plan</span></span>
-            <span class="hero-title-sub block mt-3 sm:mt-4 text-cream/90">— fără ore pierdute între InstarAnalytics și&nbsp;Excel.</span>
-          </h1>
-
-          <p class="mt-8 sm:mt-10 text-base sm:text-lg text-cream/75 leading-relaxed max-w-xl font-light">
-            PlanX reunește datele de audiență, bugetul și condițiile negociate cu fiecare stație. Construiești planul, compari variante, evaluezi rezultatele și generezi comenzile către stații.
-          </p>
-
-          <div class="mt-11 sm:mt-14 flex flex-col sm:flex-row items-stretch sm:items-center gap-6 sm:gap-8">
-            <a href="#contact" class="inline-flex items-center justify-center whitespace-nowrap px-8 xl:px-9 py-4 sm:py-5 rounded-full bg-cream text-matte text-xs tracking-[0.18em] uppercase font-medium hover:bg-copper transition-colors">
-              PROGRAMEAZĂ UN DEMO
-            </a>
-            <a href="#module" class="group inline-flex items-center justify-center sm:justify-start gap-3 py-2 whitespace-nowrap text-xs tracking-[0.18em] uppercase text-cream border-b border-cream/35 hover:text-copper hover:border-copper transition-colors self-center sm:self-auto">
-              DESCOPERĂ <span class="planx">Plan<span class="planx-x">X</span></span>
-              <svg class="w-4 h-4 transition-transform group-hover:translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6" /></svg>
-            </a>
-          </div>
-
-          <p class="mt-10 sm:mt-12 flex items-start gap-3 text-sm text-cream/65 leading-relaxed max-w-lg">
-            <svg class="w-[18px] h-[18px] mt-0.5 shrink-0 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path stroke-linecap="round" d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5" /></svg>
-            <span>Datele și condițiile comerciale rămân local. Nu pleacă din agenție.</span>
-          </p>
-        </div>
-
-        <!-- Captură reală PlanX.
-             Înlocuiește assets/planx-hero-tv-radio-v2.png cu orice captură (PNG cu fundal transparent arată cel mai bine).
-             Dacă fișierul lipsește, apare un cadru gol, fără interfață inventată. -->
-        <div class="lg:col-span-6">
-          <figure class="hero-shot relative">
-            <img src="assets/planx-hero-tv-radio-v2.png"
-                 alt="PlanX: Summary-ul unei campanii TV și station sheet-ul unei campanii radio"
-                 width="1794" height="1584"
-                 class="w-full h-auto drop-shadow-2xl"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="hero-shot-empty hidden aspect-[1794/1584] w-full rounded-2xl border border-dashed border-cream/25 bg-cream/[0.03] flex-col items-center justify-center text-center p-8">
-              <p class="eyebrow text-copper mb-2">CAPTURĂ <span class="planx">Plan<span class="planx-x">X</span></span></p>
-              <p class="text-xs text-cream/55 font-mono">assets/planx-hero-tv-radio-v2.png</p>
-            </div>
-          </figure>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 01 · MODULE ===================== -->
-  <section id="module" class="bg-cream text-ink py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-10 border-b hairline-light">
-        <div>
-          <p class="eyebrow text-copper mb-2">01 · CE FACE <span class="planx">Plan<span class="planx-x">X</span></span></p>
-          <p class="text-sm text-bodylight">Două module în aceeași aplicație, TV și Radio: le folosești pe amândouă sau doar pe unul. Mai jos vezi fluxul de lucru, demo-ul video și capturi pentru fiecare.</p>
-        </div>
-        <div class="inline-flex p-1.5 rounded-full bg-matte/5 border hairline-light self-start sm:self-auto" role="tablist" aria-label="Module PlanX">
-          <button id="tab-tv" type="button" role="tab" aria-selected="true" aria-controls="panel-tv" class="px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all bg-matte text-cream shadow-sm"><span class="planx">Plan<span class="planx-x">X</span></span> TV</button>
-          <button id="tab-radio" type="button" role="tab" aria-selected="false" aria-controls="panel-radio" class="px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all text-ink/70 hover:text-ink"><span class="planx">Plan<span class="planx-x">X</span></span> Radio</button>
-        </div>
-      </div>
-
-      <!-- ---------- PANEL TV ---------- -->
-      <div id="panel-tv" role="tabpanel" aria-labelledby="tab-tv" class="pt-12 sm:pt-16 fade-swap">
-        <div class="mb-12 sm:mb-14">
-          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.85rem] text-ink font-normal leading-[1.2] mb-6">
-            Planul TV pornește de la audiența fiecărui break.
-          </h2>
-          <p class="text-bodylight text-base sm:text-lg leading-relaxed">
-            PlanX TV lucrează direct cu InstarAnalytics, pe licența agenției. Preia audiențele pe break-uri, pe targetul de brand și pe targetul de vânzare al fiecărei stații, aplică deal-urile și construiește planul. Apoi calculează reach-ul și urmărește difuzarea față de plan.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pb-14 sm:pb-16 border-b hairline-light">
-          <div>
-            <p class="eyebrow text-copper mb-3">01 · PLANIFICARE</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Bugetul împărțit cu logică de planner</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li><strong class="font-medium text-ink">Main plan</strong>: fiecare stație primește cota de buget pe care o alegi.</li>
-              <li><strong class="font-medium text-ink">Proposal</strong>: cel mai mic cost per TRP, în limitele setate.</li>
-              <li><strong class="font-medium text-ink">Maintenance plan</strong>: TRP-ul cel mai ieftin, între flight-urile principale.</li>
-              <li>Limite pe stație și daypart, minim prime time, spoturi pe zi, oră și program, prag minim de audiență, premium positions.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="eyebrow text-copper mb-3">02 · DEAL-URI ȘI EDITARE</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Modifici planul, cifrele se recalculează singure</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>CPP, prime time, discounturi, suprataxe de poziție și de program, pe fiecare stație.</li>
-              <li>Station sheet pe break-uri × zile: schimbi spoturi, totalurile se actualizează imediat.</li>
-              <li>Find &amp; Replace pe creații, pe stații și perioade alese.</li>
-              <li>Paste spots from Excel: preiei în PlanX un plan existent din Excel, organizat pe break-uri și zile, cu verificarea automată a numărului de spoturi.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="eyebrow text-copper mb-3">03 · REACH, EXPORT, MONITORING</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Din plan în comenzi, apoi în post-buy</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>Reach 1+, 2+, 3+ pe planul final, prin analiza de reach din InstarAnalytics.</li>
-              <li>Export pentru client și comanda fiecărei stații, în Excel, fără formulele interne.</li>
-              <li>Monitoring: spoturile difuzate, încărcate din InstarAnalytics și comparate cu planul (TRP, cost, poziții, creații), cu alerte la abateri.</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Estimarea audiențelor TV (doar în modulul TV) -->
-        <div id="estimare" class="mt-12 sm:mt-14 rounded-2xl bg-forest text-cream px-6 py-9 sm:px-10 sm:py-12 lg:px-12 scroll-mt-28">
-          <p class="eyebrow text-copper mb-4">ESTIMAREA AUDIENȚELOR TV</p>
-          <h3 class="font-editorial text-2xl sm:text-3xl lg:text-4xl text-cream font-normal leading-[1.2] mb-10 sm:mb-12">
-            Tu setezi strategia. PlanX ține cont de perioada anului și de stațiile mici.
-          </h3>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
-        <div class="pt-7 border-t border-cream/20">
-          <p class="eyebrow text-copper mb-3">01 · SEZONALITATEA</p>
-          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Estimări care țin cont de perioada anului</h3>
-          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
-            Audiențele nu livrează la fel în fiecare lună. Estimarea PlanX ține cont de sezonalitate, iar corecția se vede în plan și poate fi modificată oricând.
-          </p>
-        </div>
-        <div class="pt-7 border-t border-cream/20">
-          <p class="eyebrow text-copper mb-3">02 · STAȚIILE MICI</p>
-          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Estimări stabile și pe stațiile de nișă</h3>
-          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
-            Pe stațiile mici, audiențele pot varia mult de la o oră la alta fără un motiv real. PlanX le stabilizează, ca planul să nu fie construit pe zgomot statistic.
-          </p>
-        </div>
-        <div class="pt-7 border-t border-cream/20">
-          <p class="eyebrow text-copper mb-3">03 · LOAD PATTERNS</p>
-          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Pornești de la cum se planifică în categorie</h3>
-          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
-            Distribuția pe stații, dayparts și săptămâni poate porni de la campanii reale din aceeași categorie. Apoi o ajustezi după brief.
-          </p>
-        </div>
-      </div>
-        </div>
-
-        <div class="pt-12 sm:pt-14">
-          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-            <p class="eyebrow text-copper">DEMO VIDEO — <span class="planx">Plan<span class="planx-x">X</span></span> TV</p>
-            <span class="text-xs text-bodylight">Audiențe din InstarAnalytics → plan → buget nou → export → monitoring</span>
-          </div>
-          <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-matte border border-ink/15 shadow-sm mb-8">
-            <video class="w-full h-full object-contain bg-matte" controls playsinline preload="metadata" poster="assets/tv-poster-53s.jpg">
-              <source src="assets/planx-tv-demo-53s-muzica.mp4" type="video/mp4" />
-            </video>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX TV — Summary" data-asset="assets/tv-screen-1-v2.webp"
-              data-caption="Bugetul, GRP, TRP, CPP și ponderea prime time ale planului, recalculate la fiecare modificare.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/tv-screen-1-v2.webp" alt="Summary în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">01 · Summary</p></div>
-            </button>
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX TV — Station sheet" data-asset="assets/tv-screen-2-v2.webp"
-              data-caption="Planul unei stații pe break-uri × zile, cu costul și TRP-ul recalculate la fiecare modificare.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/tv-screen-2-v2.webp" alt="Station sheet în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">02 · Station sheet</p></div>
-            </button>
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX TV — Monitoring" data-asset="assets/tv-screen-3-v2.webp"
-              data-caption="Spoturile difuzate comparate cu planul: buget, TRP și GRP la zi, estimarea la final și situația pe fiecare stație.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/tv-screen-3-v2.webp" alt="Monitoring în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">03 · Monitoring</p></div>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- ---------- PANEL RADIO ---------- -->
-      <div id="panel-radio" role="tabpanel" aria-labelledby="tab-radio" class="hidden pt-12 sm:pt-16 fade-swap">
-        <div class="mb-12 sm:mb-14">
-          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.85rem] text-ink font-normal leading-[1.2] mb-6">
-            Clientul cere altă variantă de buget? Planul se reface în câteva secunde.
-          </h2>
-          <p class="text-bodylight text-base sm:text-lg leading-relaxed">
-            În Excel, fiecare variantă de buget înseamnă spoturi mutate de mână pe stații și ore. PlanX Radio pornește de la rate card, deal-uri și audiențele SAR, împarte bugetul pe stații și intervale orare, și arată imediat GRP-ul, reach-ul și costul fiecărei variante.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pb-14 sm:pb-16 border-b hairline-light">
-          <div>
-            <p class="eyebrow text-copper mb-3">01 · PLANIFICARE PE BUGET</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Budget % sau spots / day</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>Alegi stațiile și cota de buget a fiecăreia, sau numărul de spoturi pe zi.</li>
-              <li>Run: planul complet pe stații, zile și ore, fără să depășească bugetul.</li>
-              <li>Schimbi bugetul, dai Run din nou, ai varianta nouă.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="eyebrow text-copper mb-3">02 · DEAL-URI REALE</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Rate card, discount, free weekend, preț fix</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>Rate card-ul pe stații și ore, cu coeficienți pe durata spotului.</li>
-              <li>Discount, spoturi free în weekend și preț fix pe spot, acolo unde stația îl oferă.</li>
-              <li>Șabloane de buget, refolosite de la o campanie la alta.</li>
-            </ul>
-          </div>
-          <div>
-            <p class="eyebrow text-copper mb-3">03 · REZULTAT ȘI COMENZI</p>
-            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Summary, station sheet, export</h3>
-            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>Summary: buget, GRP, reach, cost per stație și discount efectiv.</li>
-              <li>Grila pe stații, editabilă spot cu spot.</li>
-              <li>Export: planul pentru client și comenzile pentru stații.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="pt-12 sm:pt-14">
-          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-            <p class="eyebrow text-copper">DEMO VIDEO — <span class="planx">Plan<span class="planx-x">X</span></span> RADIO</p>
-            <span class="text-xs text-bodylight">Bugetul se schimbă → Run → planul refăcut → export</span>
-          </div>
-          <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-matte border border-ink/15 shadow-sm mb-8">
-            <video class="w-full h-full object-contain bg-matte" controls playsinline preload="metadata" poster="assets/radio-poster-v4.jpg">
-              <source src="assets/planx-radio-demo-50s-muzica.mp4" type="video/mp4" />
-            </video>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX Radio — Station sheet" data-asset="assets/radio-screen-1-v2.webp"
-              data-caption="Grila unei stații pe ore și zile: spoturile plătite și cele gratuite (în verde), cu bugetul și GRP-ul pe fiecare oră.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/radio-screen-1-v2.webp" alt="Station sheet în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">01 · Station sheet</p></div>
-            </button>
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX Radio — Summary" data-asset="assets/radio-screen-2-v2.webp"
-              data-caption="Bugetul, spoturile, GRP-ul, reach-ul estimat și discountul efectiv, pe campanie și pe fiecare execuție.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/radio-screen-2-v2.webp" alt="Summary în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">02 · Summary</p></div>
-            </button>
-            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
-              data-title="PlanX Radio — Export" data-asset="assets/radio-screen-3-v2.webp"
-              data-caption="Situația pe stații și flowchart-ul pe zile; planul pentru client și comenzile pentru stații ies direct în Excel.">
-              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
-                <img src="assets/radio-screen-3-v2.webp" alt="Export în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
-                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
-              </div>
-              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">03 · Client plan &amp; station orders</p></div>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 03 · SECURITATE ===================== -->
-  <section id="securitate" class="bg-matte text-cream py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="mb-14 sm:mb-16">
-        <p class="eyebrow text-copper mb-4">02 · DATELE ȘI SECURITATEA</p>
-        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-cream font-normal leading-[1.2]">
-          Deal-urile agenției rămân pe calculatorul plannerului.
-        </h2>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
-        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
-          <p class="eyebrow text-copper mb-3">01</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Fără cloud, fără conturi</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">PlanX nu are server și nu cere cont. Citește și scrie doar în folderele alese de utilizator: folderul campaniei și folderul InstarAnalytics.</p>
-        </div>
-        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
-          <p class="eyebrow text-copper mb-3">02</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Datele de audiență rămân pe licența voastră</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">PlanX nu vine cu audiențe și nu le trimite nicăieri. Folosește exporturile din InstarAnalytics și datele SAR pe care agenția le are deja, pe propriile licențe.</p>
-        </div>
-        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
-          <p class="eyebrow text-copper mb-3">03</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Licență legată de calculator</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Cheia de licență funcționează doar pe calculatorul pentru care a fost emisă, cu parolă la fiecare pornire. Planurile salvate se deschid doar cu o licență validă, deci un fișier trimis din greșeală nu poate fi citit în afara agenției.</p>
-        </div>
-        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
-          <p class="eyebrow text-copper mb-3">04</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Exporturi curate pentru client</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Planul pentru client și comenzile pentru stații ies formatate, fără formulele și calculele interne ale agenției.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 03 · INSTALARE ===================== -->
-  <section id="instalare" class="bg-cream text-ink py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-        <div class="lg:col-span-5">
-          <p class="eyebrow text-copper mb-4">03 · INSTALARE</p>
-          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-ink font-normal leading-[1.2] mb-6">
-            Nu se instalează. Dezarhivezi și pornești.
-          </h2>
-          <p class="text-bodylight text-base leading-relaxed mb-8">
-            PlanX e un program portabil: un folder cu PlanX.exe. Nu are nevoie de drepturi de administrator, deci de obicei nu e nevoie nici de IT.
-          </p>
-          <div class="rounded-2xl border hairline-light bg-white/60 p-6">
-            <p class="eyebrow text-copper mb-4">CE ÎȚI TREBUIE</p>
-            <ul class="feature-list space-y-2.5 text-sm text-bodylight leading-relaxed">
-              <li>Windows 10 sau 11 (componenta Microsoft Edge WebView2 e deja inclusă)</li>
-              <li>Pentru PlanX TV: InstarAnalytics instalat, pe licența agenției</li>
-              <li>Pentru PlanX Radio: rate card-ul, deal-urile și audiențele SAR, în Excel</li>
-            </ul>
-          </div>
-        </div>
-        <div class="lg:col-span-7">
-          <ol class="space-y-0">
-            <li class="flex gap-5 py-6 border-t hairline-light">
-              <span class="font-editorial text-3xl text-copper w-10 shrink-0">1</span>
-              <div>
-                <h3 class="font-editorial text-xl text-ink mb-1.5">Dezarhivezi folderul PlanX</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Oriunde pe calculator, de exemplu în Documents. Faci o scurtătură pe desktop către PlanX.exe.</p>
-              </div>
-            </li>
-            <li class="flex gap-5 py-6 border-t hairline-light">
-              <span class="font-editorial text-3xl text-copper w-10 shrink-0">2</span>
-              <div>
-                <h3 class="font-editorial text-xl text-ink mb-1.5">Activezi licența</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">La prima pornire, PlanX afișează codul calculatorului. Îl copiezi și ni-l trimiți; primești cheia de licență și, separat, parola. Le introduci o singură dată, apoi se cere doar parola.</p>
-              </div>
-            </li>
-            <li class="flex gap-5 py-6 border-t hairline-light">
-              <span class="font-editorial text-3xl text-copper w-10 shrink-0">3</span>
-              <div>
-                <h3 class="font-editorial text-xl text-ink mb-1.5">Alegi folderul InstarAnalytics</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">O singură dată, de obicei C:\Infosys+. PlanX își găsește singur subfolderele de export. Primești analizele și batch-urile InstarAnalytics gata făcute; schimbi doar brandul și targeturile de cumpărare ale stațiilor.</p>
-              </div>
-            </li>
-            <li class="flex gap-5 py-6 border-t border-b hairline-light">
-              <span class="font-editorial text-3xl text-copper w-10 shrink-0">4</span>
-              <div>
-                <h3 class="font-editorial text-xl text-ink mb-1.5">Faci primul plan</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Campania, deal-urile, Run. La demo parcurgem împreună un brief real al vostru.</p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 05 · TESTARE ===================== -->
-  <section id="testare" class="bg-matte text-cream py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="mb-14 sm:mb-16">
-        <p class="eyebrow text-copper mb-4">04 · CUM FUNCȚIONEAZĂ TESTAREA</p>
-        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-cream font-normal leading-[1.2]">
-          Testați 30 de zile gratuit.
-        </h2>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
-        <div class="pt-7 border-t hairline-dark">
-          <p class="eyebrow text-copper mb-3">01</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Demo de 15 minute</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Parcurgem fluxul pentru TV, Radio sau ambele, pe felul în care lucrează echipa voastră, și stabilim ce trebuie adaptat.</p>
-        </div>
-        <div class="pt-7 border-t hairline-dark">
-          <p class="eyebrow text-copper mb-3">02</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">30 de zile pe calculatoarele voastre</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Primiți licențe de evaluare și testați PlanX. Vă ajutăm la pornire și la configurarea InstarAnalytics.</p>
-        </div>
-        <div class="pt-7 border-t hairline-dark">
-          <p class="eyebrow text-copper mb-3">03</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Decideți după rezultate</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Dacă PlanX vă scurtează timpul de lucru, continuăm. Dacă nu, licența expiră și nu aveți nicio obligație.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 06 · FAQ + DESPRE ===================== -->
-  <section id="intrebari" class="bg-cream text-ink py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-      <div class="lg:col-span-5">
-        <p class="eyebrow text-copper mb-4">05 · DE UNDE VINE <span class="planx">Plan<span class="planx-x">X</span></span></p>
-        <h2 class="font-editorial text-3xl sm:text-4xl text-ink font-normal leading-[1.2] mb-6">Pornit din munca de planning, nu din teorie.</h2>
-        <p class="text-bodylight text-base leading-relaxed">
-          PlanX e dezvoltat de Florens Media Strategy, pe baza a peste 20 de ani de lucru în piața media din România: media research, agenții media, televiziune și marketing la client. Fiecare funcție pornește de la o problemă din munca de zi cu zi: audiențe și indici de afinitate greu de estimat pe stațiile mici (rating sub 0,1%), căutarea celui mai bun scenariu de plan pentru bugetul dat, variante de buget refăcute de multe ori, deal-uri complexe greu de aplicat, comenzi către stații pregătite manual.
-        </p>
-      </div>
-      <div class="lg:col-span-7">
-        <p class="eyebrow text-copper mb-4">ÎNTREBĂRI FRECVENTE</p>
-        <div class="border-t hairline-light">
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Merge pe Mac?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Acum PlanX rulează pe Windows 10 și 11. InstarAnalytics rulează oricum pe Windows, iar o variantă pentru Mac e în pregătire.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Am nevoie de InstarAnalytics?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Pentru PlanX TV, da: audiențele, reach-ul și monitoringul vin din InstarAnalytics, pe licența agenției. PlanX Radio lucrează cu fișiere Excel (rate card, deal-uri, audiențe SAR) și nu are nevoie de InstarAnalytics.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Pot importa planurile făcute deja în Excel?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da, la TV, dacă planul e organizat pe break-uri și zile, cu o coloană de spoturi. PlanX verifică automat că numărul de spoturi se potrivește cu fișierul original. Pentru alte formate, ne trimiteți un exemplu și verificăm.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Are nevoie de internet?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Nu. Licența se verifică pe calculator, iar planurile se salvează local. Internetul îl folosești doar ca să primești versiunile noi.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Se poate adapta PlanX la felul în care lucrăm?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da. PlanX se poate adapta la nevoile agenției și ale clienților ei: formatul planului trimis clientului și al comenzilor către stații, importul planurilor existente, targeturile folosite și regulile de planificare. Adaptările le stabilim împreună, la demo sau în perioada de testare.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cum se fac actualizările?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Primești un folder nou cu versiunea actualizată. Planurile salvate și licența rămân valabile. Cu 14 zile înainte de expirarea licenței, PlanX afișează un avertisment.</p>
-          </details>
-          <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cine mă ajută dacă apare o problemă?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Suportul îl oferă direct Florens Media, pe email și la telefon. Corecturile vin ca versiuni noi, iar planurile salvate rămân valabile.</p>
-          </details>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== 07 · CONTACT ===================== -->
-  <section id="contact" class="bg-forest text-cream py-20 sm:py-28">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-        <div class="lg:col-span-5">
-          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] text-cream font-normal leading-[1.2] mb-6">Vrei să vezi PlanX pe un brief al echipei tale?</h2>
-          <p class="text-sm sm:text-base text-cream/80 leading-relaxed mb-10 font-light">Scrie-mi direct sau completează formularul pentru un demo de 15 minute și acces la testarea de 30 de zile.</p>
-          <div class="space-y-6 pt-8 border-t border-cream/15">
-            <div>
-              <p class="eyebrow text-cream/60 mb-1.5">TELEFON</p>
-              <a href="tel:+40745022230" class="font-editorial text-2xl text-cream hover:text-copper transition-colors">+40 745 022 230</a>
-            </div>
-            <div>
-              <p class="eyebrow text-cream/60 mb-1.5">EMAIL</p>
-              <a href="mailto:office@florensmedia.ro" class="font-editorial text-2xl text-cream hover:text-copper transition-colors break-all">office@florensmedia.ro</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-7">
-          <form id="trialForm" class="space-y-7" novalidate>
-            <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
-              <div>
-                <label for="nume" class="eyebrow text-cream/70 block mb-1">NUME *</label>
-                <input id="nume" name="nume" type="text" required placeholder="Nume și prenume" class="editorial-input" />
-              </div>
-              <div>
-                <label for="companie" class="eyebrow text-cream/70 block mb-1">AGENȚIE / COMPANIE *</label>
-                <input id="companie" name="companie" type="text" required placeholder="Numele agenției sau companiei" class="editorial-input" />
-              </div>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
-              <div>
-                <label for="modul" class="eyebrow text-cream/70 block mb-1">MODUL DE INTERES</label>
-                <select id="modul" name="modul" class="editorial-input editorial-select cursor-pointer">
-                  <option value="PlanX TV și Radio">PlanX TV și Radio</option>
-                  <option value="PlanX TV">PlanX TV</option>
-                  <option value="PlanX Radio">PlanX Radio</option>
-                </select>
-              </div>
-              <div>
-                <label for="planneri" class="eyebrow text-cream/70 block mb-1">NUMĂR DE PLANNERI</label>
-                <input id="planneri" name="planneri" type="text" inputmode="numeric" placeholder="ex. 5" class="editorial-input" />
-              </div>
-            </div>
-            <div>
-              <label for="mesaj" class="eyebrow text-cream/70 block mb-1">MESAJ</label>
-              <textarea id="mesaj" name="mesaj" rows="3" placeholder="Opțional: preferi întâi un demo sau direct testarea?" class="editorial-input resize-none"></textarea>
-            </div>
-            <p class="text-xs text-cream/60 leading-relaxed">Datele trimise ajung doar la Florens Media și le folosim ca să te contactăm. Detalii în <a href="https://florensmedia.ro/confidentialitate.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-copper">politica de confidențialitate</a>.</p>
-            <div id="formFeedback" class="hidden rounded-xl px-5 py-4 text-sm leading-relaxed border"></div>
-            <div class="pt-2">
-              <button type="submit" class="w-full sm:w-auto px-9 py-4 rounded-full border border-cream/45 bg-transparent text-cream text-xs tracking-[0.16em] uppercase font-medium hover:bg-cream hover:text-forest transition-all">TRIMITE SOLICITAREA</button>
-            </div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FOOTER ===================== -->
-  <footer class="bg-matte text-bodydark py-8 border-t hairline-dark">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-4 text-xs">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-        <p>© 2026 Florens Media Strategy S.R.L. · PlanX</p>
-        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="hover:text-copper transition-colors">← florensmedia.ro</a>
-      </div>
-      <p class="text-bodydark/60 leading-relaxed">PlanX nu este afiliat producătorului InstarAnalytics sau studiului de audiență radio SAR și nu include date de audiență; folosește datele pe care utilizatorul le are pe propriile licențe.</p>
-    </div>
-  </footer>
-
-  <!-- ===================== LIGHTBOX ===================== -->
-  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-matte/90 backdrop-blur-sm p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
-    <div class="relative w-full max-w-5xl rounded-2xl border hairline-dark bg-charcoal overflow-hidden shadow-2xl">
-      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b hairline-dark">
-        <h3 id="lightboxTitle" class="font-editorial text-lg sm:text-xl text-cream font-normal">Captură PlanX</h3>
-        <button id="lightboxClose" type="button" aria-label="Închide previzualizarea" class="p-2 rounded-full border hairline-dark text-bodydark hover:text-cream hover:border-copper transition-colors">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" /></svg>
-        </button>
-      </div>
-      <div class="p-5 sm:p-7">
-        <div id="lightboxStage" class="aspect-[16/10] w-full rounded-xl bg-matte border hairline-dark flex items-center justify-center overflow-hidden"></div>
-        <p id="lightboxCaption" class="text-xs sm:text-sm text-bodydark leading-relaxed mt-4"></p>
+      <div class="about-facts">
+        <span data-en="20+ years in media" data-ro="20+ ani în media">20+ ani în media</span>
+        <span data-en="Offline media" data-ro="Media offline">Media offline</span>
+        <span data-en="Research &amp; audiences" data-ro="Cercetare și audiențe">Cercetare și audiențe</span>
+        <span data-en="Client · agency" data-ro="Client · agenție">Client · agenție</span>
+        <span data-en="Media owner · research" data-ro="Media owner · research">Media owner · research</span>
       </div>
     </div>
   </div>
+</section>
+<section class="section" id="insights">
+<div class="section-grid reveal">
+<div class="label" data-en="05 · Insights" data-ro="05 · Perspective">05 · Perspective</div>
+<div>
+<h2 class="display" data-en="Worth considering before your next media investment." data-ro="Idei utile înainte de următoarea investiție media.">Idei utile înainte de următoarea investiție media.</h2>
+<p class="intro" data-en="Perspectives on strategy, audiences, measurement and the media decisions behind the numbers." data-ro="Observații despre strategie, audiențe, măsurare și deciziile media din spatele cifrelor.">Observații despre strategie, audiențe, măsurare și deciziile media din spatele cifrelor.</p>
+<div class="art-grid">
+<a class="art-card" href="nu-au-crescut-vanzarile.html"><span class="tag" data-en="Campaign evaluation" data-ro="Evaluarea campaniilor">Evaluarea campaniilor</span><h3 data-en="Sales did not grow. Does that mean media did not work?" data-ro="Nu au crescut vânzările. Înseamnă că media nu a funcționat?">Nu au crescut vânzările. Înseamnă că media nu a funcționat?</h3><p data-en="Sales did not grow after the campaign. Before concluding that media did not work, look at the whole path between the ad and the purchase." data-ro="Vânzările nu au crescut după campanie. Înainte de concluzia „media nu a funcționat”, merită văzut ce s-a întâmplat pe tot traseul dintre reclamă și cumpărare.">Vânzările nu au crescut după campanie. Înainte de concluzia „media nu a funcționat”, merită văzut ce s-a întâmplat pe tot traseul dintre reclamă și cumpărare.</p><span class="go" data-en="Read the article (in Romanian) →" data-ro="Citește articolul →">Citește articolul →</span></a>
+<a class="art-card" href="cum-alegi-targetul-pentru-o-campanie-tv.html"><span class="tag" data-en="Media planning" data-ro="Planificare media">Planificare media</span><h3 data-en="How to choose the target for a TV campaign" data-ro="Cum alegi targetul pentru o campanie TV">Cum alegi targetul pentru o campanie TV</h3><p data-en="Many TV briefs carry over a target nobody has checked in years. What the audience panel offers beyond age and gender, and a three-step check." data-ro="Multe briefuri TV preiau un target pe care nu l-a mai verificat nimeni de ani buni. Ce oferă panelul de audiență dincolo de vârstă și sex și o verificare în trei pași.">Multe briefuri TV preiau un target pe care nu l-a mai verificat nimeni de ani buni. Ce oferă panelul de audiență dincolo de vârstă și sex și o verificare în trei pași.</p><span class="go" data-en="Read the article (in Romanian) →" data-ro="Citește articolul →">Citește articolul →</span></a>
+<a class="art-card" href="intrebari-inainte-sa-aprobi-un-plan-media.html"><span class="tag" data-en="Media planning" data-ro="Planificare media">Planificare media</span><h3 data-en="5 questions to ask before approving a media plan" data-ro="5 întrebări de pus înainte să aprobi un plan media">5 întrebări de pus înainte să aprobi un plan media</h3><p data-en="Many campaign problems are visible in the plan itself. Five simple questions to ask before approval, not after the budget is spent." data-ro="Multe probleme dintr-o campanie se văd încă din plan. Cinci întrebări simple, de pus înainte de aprobare, nu după ce bugetul a fost cheltuit.">Multe probleme dintr-o campanie se văd încă din plan. Cinci întrebări simple, de pus înainte de aprobare, nu după ce bugetul a fost cheltuit.</p><span class="go" data-en="Read the article (in Romanian) →" data-ro="Citește articolul →">Citește articolul →</span></a>
+</div>
+<a class="art-all" href="articole.html" data-en="All articles →" data-ro="Toate articolele →">Toate articolele →</a>
+</div>
+</div>
+</section>
+<section class="section" id="start">
+<div class="section-grid reveal">
+<div class="label" data-en="06 · How we start" data-ro="06 · Cum începem">06 · Cum începem</div>
+<div>
+<h2 class="display" data-en="The first step is a conversation." data-ro="Primul pas e o discuție.">Primul pas e o discuție.</h2>
+<div class="process">
+<div class="step"><span class="n">01</span><h3 data-en="A 30-minute call" data-ro="Discuție de 30 de minute">Discuție de 30 de minute</h3><p data-en="Free of charge. You tell me the context and the decision you need to make." data-ro="Fără cost. Îmi spui contextul și decizia pe care trebuie să o iei.">Fără cost. Îmi spui contextul și decizia pe care trebuie să o iei.</p></div>
+<div class="step"><span class="n">02</span><h3 data-en="A clear proposal" data-ro="O propunere clară">O propunere clară</h3><p data-en="Within a few days: what I will look at, how long it will take and what it will cost." data-ro="În câteva zile: ce analizez, în cât timp și cu ce cost.">În câteva zile: ce analizez, în cât timp și cu ce cost.</p></div>
+<div class="step"><span class="n">03</span><h3 data-en="The work itself" data-ro="Lucrul efectiv">Lucrul efectiv</h3><p data-en="A one-off project or ongoing support, depending on what you need." data-ro="Un proiect punctual sau o colaborare continuă, în funcție de ce ai nevoie.">Un proiect punctual sau o colaborare continuă, în funcție de ce ai nevoie.</p></div>
+</div>
+<a class="start-cta" href="#contact" data-en="Book the call" data-ro="Programează discuția">Programează discuția</a>
+</div>
+</div>
+</section>
+<section class="section" id="faq">
+<div class="section-grid reveal">
+<div class="label" data-en="07 · FAQ" data-ro="07 · Întrebări frecvente">07 · Întrebări frecvente</div>
+<div>
+<h2 class="display" data-en="Short answers before the first call." data-ro="Răspunsuri scurte, înainte de primul telefon.">Răspunsuri scurte, înainte de primul telefon.</h2>
+<div class="faq">
+<details class="faq-item"><summary><span data-en="What does an independent media consultant do?" data-ro="Ce face un consultant media independent?">Ce face un consultant media independent?</span></summary><p data-en="I help you make better media decisions. I review strategy, media plans and campaign results against your business objectives. Unlike an agency, I don&#x27;t buy or sell media space, so my recommendations don&#x27;t depend on how much budget is spent." data-ro="Te ajut să iei decizii media mai bune. Analizez strategia, planurile media și rezultatele campaniilor pornind de la obiectivele tale de business. Spre deosebire de o agenție, nu cumpăr și nu vând spațiu media, așa că recomandările mele nu depind de cât de mare este bugetul investit.">Te ajut să iei decizii media mai bune. Analizez strategia, planurile media și rezultatele campaniilor pornind de la obiectivele tale de business. Spre deosebire de o agenție, nu cumpăr și nu vând spațiu media, așa că recomandările mele nu depind de cât de mare este bugetul investit.</p></details>
+<details class="faq-item"><summary><span data-en="How is this different from a media agency?" data-ro="Care e diferența față de o agenție media?">Care e diferența față de o agenție media?</span></summary><p data-en="An agency plans and buys media on your behalf. I don&#x27;t replace the agency: I can work alongside it or independently assess what it proposes. Many clients bring me in as a second opinion before an important decision." data-ro="Agenția planifică și cumpără media în numele tău. Eu nu înlocuiesc agenția: pot lucra alături de ea sau pot evalua independent ce propune. Mulți clienți apelează la mine ca la o a doua opinie înaintea unei decizii importante.">Agenția planifică și cumpără media în numele tău. Eu nu înlocuiesc agenția: pot lucra alături de ea sau pot evalua independent ce propune. Mulți clienți apelează la mine ca la o a doua opinie înaintea unei decizii importante.</p></details>
+<details class="faq-item"><summary><span data-en="What kind of projects do you take on?" data-ro="Ce tipuri de proiecte faci?">Ce tipuri de proiecte faci?</span></summary><p data-en="Media plan reviews before launch, post-buy analysis after a campaign, audience and competitive analysis, media strategy, and dashboards that bring together media, sales and research data." data-ro="Evaluarea planurilor media înainte de lansare, analize post-buy după campanie, analize de audiență și de competiție, strategie media și dashboarduri care adună la un loc date din media, vânzări și research.">Evaluarea planurilor media înainte de lansare, analize post-buy după campanie, analize de audiență și de competiție, strategie media și dashboarduri care adună la un loc date din media, vânzări și research.</p></details>
+<details class="faq-item"><summary><span data-en="Which media channels do you work with?" data-ro="Cu ce canale media lucrezi?">Cu ce canale media lucrezi?</span></summary><p data-en="TV, radio, OOH and cinema, and above all television, where I have the most experience, including in audience measurement. In integrated projects I also look at how these channels work alongside digital." data-ro="TV, radio, OOH și cinema, și mai ales televiziune, unde am cea mai multă experiență, inclusiv în măsurarea audiențelor. În proiectele integrate analizez și felul în care aceste canale lucrează împreună cu digitalul.">TV, radio, OOH și cinema, și mai ales televiziune, unde am cea mai multă experiență, inclusiv în măsurarea audiențelor. În proiectele integrate analizez și felul în care aceste canale lucrează împreună cu digitalul.</p></details>
+<details class="faq-item"><summary><span data-en="Do you only work with large companies?" data-ro="Lucrezi doar cu companii mari?">Lucrezi doar cu companii mari?</span></summary><p data-en="No. I work with brands that invest in advertising, whatever their size. For a company with a smaller budget, an independent review can matter even more, because every euro spent has to deliver." data-ro="Nu. Lucrez cu branduri care investesc în publicitate, indiferent de mărime. Pentru o companie cu buget mai mic, o evaluare independentă poate conta chiar mai mult, pentru că fiecare leu investit trebuie să aducă rezultate.">Nu. Lucrez cu branduri care investesc în publicitate, indiferent de mărime. Pentru o companie cu buget mai mic, o evaluare independentă poate conta chiar mai mult, pentru că fiecare leu investit trebuie să aducă rezultate.</p></details>
+<details class="faq-item"><summary><span data-en="How long does a project take and what does it cost?" data-ro="Cât durează și cât costă o colaborare?">Cât durează și cât costă o colaborare?</span></summary><p data-en="It depends on the project, from a one-off media plan review to a long-term collaboration. The first step is a free 30-minute call. After that you receive a clear proposal covering what I will look at, how long it will take and what it will cost." data-ro="Depinde de proiect: de la evaluarea punctuală a unui plan media până la o colaborare pe termen lung. Primul pas este o discuție de 30 de minute, fără cost. După ea primești o propunere clară, cu ce analizez, în cât timp și la ce preț.">Depinde de proiect: de la evaluarea punctuală a unui plan media până la o colaborare pe termen lung. Primul pas este o discuție de 30 de minute, fără cost. După ea primești o propunere clară, cu ce analizez, în cât timp și la ce preț.</p></details>
+<details class="faq-item"><summary><span data-en="Will my company&#x27;s data stay confidential?" data-ro="Datele companiei mele rămân confidențiale?">Datele companiei mele rămân confidențiale?</span></summary><p data-en="Yes. Data received from clients is used only for the project in question and is never made public. The demos on this website use fictional data only." data-ro="Da. Datele primite de la clienți sunt folosite doar pentru proiectul respectiv și nu sunt făcute publice. Demo-urile de pe acest site folosesc exclusiv date fictive.">Da. Datele primite de la clienți sunt folosite doar pentru proiectul respectiv și nu sunt făcute publice. Demo-urile de pe acest site folosesc exclusiv date fictive.</p></details>
+</div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="contact-wrap reveal">
+<div class="contact-intro">
+<h2 data-en="Sometimes, an outside perspective changes the decision." data-ro="Uneori, o perspectivă din exterior schimbă decizia.">Uneori, o perspectivă din exterior schimbă decizia.</h2>
+<p data-en="For media strategy, research, audit, campaign evaluation and custom dashboard projects." data-ro="Pentru proiecte de strategie media, cercetare, audit, evaluarea campaniilor sau dashboarduri personalizate.">Pentru proiecte de strategie media, cercetare, audit, evaluarea campaniilor sau dashboarduri personalizate.</p>
+<div class="contact-links">
+<a href="tel:+40745022230"><small data-en="Phone" data-ro="Telefon">Telefon</small><strong>+40 745 022 230</strong></a>
+<a href="mailto:office@florensmedia.ro"><small>Email</small><strong>office@florensmedia.ro</strong></a>
+<a href="https://www.linkedin.com/company/florens-media/" target="_blank" rel="noopener"><small>LinkedIn</small><strong>Florens Media</strong></a>
+</div>
+</div>
+<form class="contact-form" id="contactForm" novalidate>
+<input type="hidden" name="access_key" value="66815ef5-a7ab-4827-904c-41d5406fb93c">
+<input type="hidden" name="subject" value="Mesaj nou de pe florensmedia.ro">
+<input type="hidden" name="from_name" value="Site Florens Media">
+<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+<div class="cf-grid">
+<label class="cf-field"><span data-en="Name" data-ro="Nume">Nume</span><input type="text" name="name" required autocomplete="name"></label>
+<label class="cf-field"><span data-en="Email" data-ro="Email">Email</span><input type="email" name="email" required autocomplete="email"></label>
+<label class="cf-field"><span data-en="Company" data-ro="Companie">Companie</span><input type="text" name="company" autocomplete="organization"></label>
+<label class="cf-field"><span data-en="What can I help with?" data-ro="Cu ce te pot ajuta?">Cu ce te pot ajuta?</span>
+<select name="topic">
+<option value="Strategie media" data-en="Media strategy" data-ro="Strategie media">Strategie media</option>
+<option value="Evaluare plan media" data-en="Media plan review" data-ro="Evaluare plan media">Evaluare plan media</option>
+<option value="Evaluare campanie / post-buy" data-en="Campaign evaluation / post-buy" data-ro="Evaluare campanie / post-buy">Evaluare campanie / post-buy</option>
+<option value="Dashboard / analiză date" data-en="Dashboard / data analysis" data-ro="Dashboard / analiză date">Dashboard / analiză date</option>
+<option value="Sprijin coordonare media" data-en="Media coordination support" data-ro="Sprijin coordonare media">Sprijin coordonare media</option>
+<option value="Altceva" data-en="Something else" data-ro="Altceva">Altceva</option>
+</select></label>
+<label class="cf-field cf-wide"><span data-en="Message" data-ro="Mesaj">Mesaj</span><textarea name="message" rows="4" required></textarea></label>
+</div>
+<label class="cf-consent"><input type="checkbox" name="gdpr" value="Da" required><span><span data-en="I have read the" data-ro="Am citit">Am citit</span> <a href="confidentialitate.html" target="_blank" rel="noopener" data-en="Privacy Policy" data-ro="Politica de confidențialitate">Politica de confidențialitate</a>.</span></label>
+<button type="submit" class="cf-submit" data-en="Send message" data-ro="Trimite mesajul">Trimite mesajul</button>
+<p class="cf-status" id="cfStatus" role="status" aria-live="polite"></p>
+</form>
+</div>
+</section>
+<button class="to-top" type="button" aria-label="Înapoi sus">
+<svg viewBox="0 0 54 54" aria-hidden="true"><circle class="ring-bg" cx="27" cy="27" r="25"></circle><circle class="ring" cx="27" cy="27" r="25"></circle></svg>
+<span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg></span>
+</button>
+<footer>
+<span class="legal">© 2026 FLORENS MEDIA STRATEGY S.R.L. · CUI 55617551 · J2026055292007 · <span style="text-transform:none">Str. Muzelor nr. 33, Bragadiru, Ilfov</span> · <a href="confidentialitate.html" data-en="Privacy Policy" data-ro="Politica de confidențialitate">Politica de confidențialitate</a></span>
+</footer>
+<script>
+let currentLang='ro';
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach((entry)=>{
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+},{threshold:.16});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
-  <button id="scrollTopBtn" type="button" aria-label="Înapoi sus" class="fixed bottom-4 right-4 z-40 w-9 h-9 rounded-full bg-matte/90 border border-copper/50 text-cream flex items-center justify-center shadow-md opacity-0 pointer-events-none transition-all duration-300 hover:bg-copper hover:text-matte">
-    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
-  </button>
+const heroSection = document.querySelector('.hero');
+const heroVideo = heroSection?.querySelector('video');
+if(heroVideo){
+  const soundToggle = heroSection.querySelector('.sound-toggle');
+  const soundLabel = soundToggle?.querySelector('.sound-label');
 
-  <script>
-    (function () {
-      // 1. Tabs
-      const tabTv = document.getElementById('tab-tv');
-      const tabRadio = document.getElementById('tab-radio');
-      const panelTv = document.getElementById('panel-tv');
-      const panelRadio = document.getElementById('panel-radio');
-      const ON = 'px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all bg-matte text-cream shadow-sm';
-      const OFF = 'px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all text-ink/70 hover:text-ink';
-      function switchTab(active) {
-        const isTv = active === 'tv';
-        tabTv.setAttribute('aria-selected', String(isTv));
-        tabRadio.setAttribute('aria-selected', String(!isTv));
-        tabTv.className = isTv ? ON : OFF;
-        tabRadio.className = isTv ? OFF : ON;
-        panelTv.classList.toggle('hidden', !isTv);
-        panelRadio.classList.toggle('hidden', isTv);
+  const updateSoundControl = ()=>{
+    const soundIsOn = !heroVideo.muted && heroVideo.volume > 0;
+    soundToggle?.setAttribute('aria-pressed', String(soundIsOn));
+    if(soundToggle){
+      soundToggle.setAttribute(
+        'aria-label',
+        soundIsOn
+          ? (currentLang === 'ro' ? 'Oprește sunetul' : 'Turn sound off')
+          : (currentLang === 'ro' ? 'Pornește sunetul' : 'Turn sound on')
+      );
+    }
+    if(soundLabel){
+      soundLabel.textContent = soundIsOn
+        ? (currentLang === 'ro' ? 'Fără sunet' : 'Sound off')
+        : (currentLang === 'ro' ? 'Cu sunet' : 'Sound on');
+    }
+  };
+
+  soundToggle?.addEventListener('click', async ()=>{
+    if(heroVideo.muted){
+      heroVideo.muted = false;
+      heroVideo.volume = 0;
+
+      // Every time sound is turned on, replay the hero animation from the beginning.
+      try{ heroVideo.currentTime = 0; }catch(e){}
+      try{ await heroVideo.play(); }catch(e){}
+
+      const targetVolume = .38;
+      const step = .038;
+      const fadeIn = window.setInterval(()=>{
+        heroVideo.volume = Math.min(targetVolume, heroVideo.volume + step);
+        if(heroVideo.volume >= targetVolume) window.clearInterval(fadeIn);
+      },35);
+    }else{
+      heroVideo.muted = true;
+    }
+    updateSoundControl();
+  });
+
+  updateSoundControl();
+  window.addEventListener('florens-language-change', updateSoundControl);
+
+  heroVideo.addEventListener('ended',()=>{
+    try{
+      heroVideo.currentTime = Math.max(0, heroVideo.duration - 0.04);
+      heroVideo.pause();
+    }catch(e){}
+  });
+  window.addEventListener('scroll',()=>{
+    const y = Math.min(window.scrollY * .025, 18);
+    const mobil = window.matchMedia('(max-width:900px)').matches;
+    heroVideo.style.transform = mobil
+      ? `translateY(${y}px) scale(1.08)`
+      : `translateX(calc(14vw + 7vw)) translateY(${y}px) scale(1.08)`;
+  },{passive:true});
+}
+
+const toggle=document.querySelector('.lang-toggle');
+function setLanguage(lang){
+  currentLang=lang;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-en][data-ro]').forEach(el=>{
+    el.textContent=el.dataset[lang];
+  });
+  toggle.textContent=lang==='en'?'RO':'EN';
+  toggle.setAttribute('aria-label',lang==='en'?'Schimbă limba în română':'Switch language to English');
+  window.dispatchEvent(new CustomEvent('florens-language-change', {detail:{lang}}));
+}
+toggle?.addEventListener('click',()=>setLanguage(currentLang==='en'?'ro':'en'));
+window.addEventListener('florens-language-change',()=>{document.querySelectorAll('a.art-all').forEach(l=>{l.href='articole.html'+(currentLang==='en'?'?lang=en':'');});document.querySelectorAll('a[href^="confidentialitate.html"]').forEach(l=>{l.href='confidentialitate.html'+(currentLang==='en'?'?lang=en':'');});});
+document.querySelectorAll('a[href^="confidentialitate.html"]').forEach(l=>{l.href='confidentialitate.html'+(currentLang==='en'?'?lang=en':'');});
+
+const cForm=document.getElementById('contactForm');
+const cStatus=document.getElementById('cfStatus');
+const cMsg={
+  missing:{ro:'Te rog completează numele, emailul și mesajul și bifează că ai citit Politica de confidențialitate.',en:'Please fill in your name, email and message, and confirm you have read the Privacy Policy.'},
+  sending:{ro:'Se trimite…',en:'Sending…'},
+  ok:{ro:'Mulțumesc! Mesajul a fost trimis. Revin în cel mai scurt timp.',en:"Thank you — your message has been sent. I'll get back to you shortly."},
+  err:{ro:'Mesajul nu a putut fi trimis. Te rog scrie-mi direct la office@florensmedia.ro.',en:"Sorry, your message couldn't be sent. Please email office@florensmedia.ro directly."}
+};
+let cKey='';
+const setStatus=k=>{cKey=k;cStatus.textContent=k?cMsg[k][currentLang]:'';};
+window.addEventListener('florens-language-change',()=>{if(cKey)setStatus(cKey);});
+cForm?.addEventListener('submit',async(e)=>{
+  e.preventDefault();
+  const req=[...cForm.querySelectorAll('[required]')];
+  let okAll=true;
+  req.forEach(f=>{if(f.type==='checkbox'){const bad=!f.checked;f.closest('.cf-consent').classList.toggle('invalid',bad);if(bad)okAll=false;return;}const bad=!f.value.trim()||(f.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.value.trim()));f.classList.toggle('invalid',bad);if(bad)okAll=false;});
+  if(!okAll){setStatus('missing');return;}
+  const fd=new FormData(cForm);
+  const btn=cForm.querySelector('.cf-submit');
+  btn.disabled=true;setStatus('sending');
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:fd});
+    const data=await res.json();
+    if(data.success){cForm.reset();setStatus('ok');}
+    else{setStatus('err');}
+  }catch(err){setStatus('err');}
+  btn.disabled=false;
+});
+setLanguage('ro');
+
+(()=>{
+  const btn=document.querySelector('.to-top');if(!btn)return;
+  const ring=btn.querySelector('.ring');const C=2*Math.PI*25;
+  ring.style.strokeDasharray=C;ring.style.strokeDashoffset=C;
+  let ticking=false;
+  const update=()=>{
+    const max=document.documentElement.scrollHeight-window.innerHeight;
+    const p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+    ring.style.strokeDashoffset=C*(1-p);
+    btn.classList.toggle('show',window.scrollY>window.innerHeight*0.6);
+    ticking=false;
+  };
+  window.addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+  window.addEventListener('resize',update);
+  btn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+  window.addEventListener('florens-language-change',()=>btn.setAttribute('aria-label',currentLang==='en'?'Back to top':'Înapoi sus'));
+  update();
+})();
+</script>
+<script>(()=>{const fix=()=>document.querySelectorAll('a.art-card').forEach(a=>{a.href=a.getAttribute('href').split('?')[0]+(currentLang==='en'?'?lang=en':'');});window.addEventListener('florens-language-change',fix);if(new URLSearchParams(location.search).get('lang')==='en')setLanguage('en');fix();})();</script>
+<script data-goatcounter="https://florensmedia.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!--
+  Fulgi de nea "de basm" - aceeasi varianta adaptata pentru florensmedia.ro
+  - apar doar intre 1 decembrie si 7 ianuarie
+  - nu apar la vizitatorii care au setat "reduce motion"
+  - nu blocheaza click-urile
+  Unde se pune: in fiecare pagina .html a site-ului,
+                chiar inainte de </body>
+  Culoarea conturului: se schimba doar in randul CONTUR_RGB de mai jos (R,G,B).
+-->
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var CONTUR_RGB = '120,145,175';  /* <-- culoarea conturului (argintiu rece) */
+
+  var azi = new Date(), m = azi.getMonth(), d = azi.getDate();
+  if (!(m === 11 || (m === 0 && d <= 7))) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var CONTUR = 'rgba(' + CONTUR_RGB + ',0.55)';
+  var HALO   = 'rgba(' + CONTUR_RGB + ',0.35)';
+
+  function cristal(size){
+    var pad = 7, s = size + pad*2, k = document.createElement('canvas');
+    k.width = k.height = s;
+    var g = k.getContext('2d'), R = size/2, lw = Math.max(1, size/16);
+    g.translate(s/2, s/2);
+    g.lineCap = 'round';
+    function brate(){
+      g.beginPath();
+      for (var i = 0; i < 6; i++){
+        var a = i*Math.PI/3, ca = Math.cos(a), sa = Math.sin(a);
+        function L(x1,y1,x2,y2){ g.moveTo(x1*ca - y1*sa, x1*sa + y1*ca); g.lineTo(x2*ca - y2*sa, x2*sa + y2*ca); }
+        L(0,0, 0,-R);
+        L(0,-R*0.45, -R*0.25,-R*0.65); L(0,-R*0.45, R*0.25,-R*0.65);
+        L(0,-R*0.72, -R*0.16,-R*0.86); L(0,-R*0.72, R*0.16,-R*0.86);
       }
-      tabTv.addEventListener('click', () => switchTab('tv'));
-      tabRadio.addEventListener('click', () => switchTab('radio'));
+    }
+    g.shadowColor = HALO; g.shadowBlur = 4;
+    g.strokeStyle = CONTUR; g.lineWidth = lw + 2;
+    brate(); g.stroke();
+    g.shadowBlur = 0;
+    g.strokeStyle = 'rgba(255,255,255,0.97)'; g.lineWidth = lw;
+    brate(); g.stroke();
+    g.beginPath(); g.arc(0,0,Math.max(1.2,size/11),0,6.28);
+    g.fillStyle = 'rgba(255,255,255,0.97)'; g.strokeStyle = CONTUR; g.lineWidth = 1;
+    g.fill(); g.stroke();
+    return k;
+  }
+  function punct(size){
+    var s = Math.ceil(size*3), k = document.createElement('canvas');
+    k.width = k.height = s;
+    var g = k.getContext('2d');
+    var gr = g.createRadialGradient(s/2,s/2,0,s/2,s/2,s/2);
+    gr.addColorStop(0,'rgba(255,255,255,1)');
+    gr.addColorStop(0.33,'rgba(255,255,255,0.95)');
+    gr.addColorStop(0.45,'rgba(' + CONTUR_RGB + ',0.5)');
+    gr.addColorStop(0.7,'rgba(' + CONTUR_RGB + ',0.18)');
+    gr.addColorStop(1,'rgba(' + CONTUR_RGB + ',0)');
+    g.fillStyle = gr; g.fillRect(0,0,s,s);
+    return k;
+  }
 
-      // 2. Mobile menu
-      const btn = document.getElementById('mobileMenuBtn');
-      const menu = document.getElementById('mobileMenu');
-      const iOpen = document.getElementById('menuIconOpen');
-      const iClose = document.getElementById('menuIconClose');
-      function setMenu(open) {
-        menu.classList.toggle('hidden', !open);
-        iOpen.classList.toggle('hidden', open);
-        iClose.classList.toggle('hidden', !open);
-        btn.setAttribute('aria-expanded', String(open));
-      }
-      btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
-      document.querySelectorAll('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => setMenu(false)));
+  var c = document.createElement('canvas');
+  c.setAttribute('aria-hidden', 'true');
+  c.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:99999';
+  document.body.appendChild(c);
+  var ctx = c.getContext('2d'), W, H, fulgi = [];
+  function resize(){ W = c.width = innerWidth; H = c.height = innerHeight; }
+  resize(); addEventListener('resize', resize);
 
-      // 3. Lightbox: arată imaginea dacă există, altfel un placeholder
-      const modal = document.getElementById('lightboxModal');
-      const stage = document.getElementById('lightboxStage');
-      const lbTitle = document.getElementById('lightboxTitle');
-      const lbCaption = document.getElementById('lightboxCaption');
-      function openLightbox(t) {
-        lbTitle.textContent = t.dataset.title || 'Captură PlanX';
-        lbCaption.textContent = t.dataset.caption || '';
-        stage.innerHTML = '';
-        const img = new Image();
-        img.alt = t.dataset.title || '';
-        img.className = 'w-full h-full object-contain';
-        img.onerror = () => { stage.innerHTML = '<p class="eyebrow text-copper">Captura va fi adăugată în curând</p>'; };
-        img.src = t.dataset.asset;
-        stage.appendChild(img);
-        modal.classList.remove('hidden'); modal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
-      }
-      function closeLightbox() {
-        modal.classList.add('hidden'); modal.classList.remove('flex');
-        document.body.style.overflow = '';
-      }
-      document.querySelectorAll('.screenshot-trigger').forEach((b) => b.addEventListener('click', () => openLightbox(b)));
-      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-      modal.addEventListener('click', (e) => { if (e.target === modal) closeLightbox(); });
-      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox(); });
+  var mobil = innerWidth < 768;
+  var N = mobil ? 28 : 60;          /* numar de fulgi */
+  for (var i = 0; i < N; i++){
+    var mare = Math.random() < 0.45;
+    var size = mare ? (mobil ? 10 : 12) + Math.random()*(mobil ? 8 : 14) : 2.5 + Math.random()*3;
+    fulgi.push({
+      img: mare ? cristal(size) : punct(size),
+      x: Math.random()*W, y: Math.random()*H,
+      v: (mare ? 0.4 : 0.25) + Math.random()*0.6,
+      o: mare ? 0.75 + Math.random()*0.25 : 0.55 + Math.random()*0.4,
+      a: Math.random()*6.28, va: (Math.random()-0.5)*0.012,
+      s: Math.random()*6.28, amp: 0.3 + Math.random()*0.6,
+      t: Math.random()*6.28
+    });
+  }
 
-      // 4. Formular: trimis prin Web3Forms (ca pe florensmedia.ro); mailto doar ca rezervă
-      const form = document.getElementById('trialForm');
-      const fb = document.getElementById('formFeedback');
-      const submitBtn = form.querySelector('button[type="submit"]');
-      const show = (ok, msg) => {
-        fb.className = 'rounded-xl px-5 py-4 text-sm leading-relaxed border ' + (ok ? 'border-cream/30 bg-cream/10 text-cream' : 'border-copper/60 bg-copper/15 text-cream');
-        fb.textContent = msg;
-      };
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        const v = (id) => document.getElementById(id).value.trim();
-        const nume = v('nume'), companie = v('companie');
-        if (!nume || !companie) { show(false, 'Completează numele și agenția, te rog.'); return; }
-        if (form.querySelector('[name="botcheck"]').checked) return;
-        const fd = new FormData();
-        fd.append('access_key', '66815ef5-a7ab-4827-904c-41d5406fb93c');
-        fd.append('subject', 'PlanX — solicitare demo / testare (' + companie + ')');
-        fd.append('from_name', 'PlanX — landing page');
-        fd.append('Nume', nume);
-        fd.append('Agenție / companie', companie);
-        fd.append('Modul', v('modul'));
-        fd.append('Număr de planneri', v('planneri') || '-');
-        fd.append('Mesaj', v('mesaj') || '-');
-        submitBtn.disabled = true; const label = submitBtn.textContent; submitBtn.textContent = 'SE TRIMITE…';
-        try {
-          const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Accept': 'application/json' }, body: fd });
-          const data = await res.json();
-          if (data.success) { form.reset(); show(true, 'Mulțumesc! Am primit solicitarea și revin în cel mult o zi lucrătoare.'); }
-          else throw new Error(data.message || 'eroare');
-        } catch (err) {
-          show(false, 'Mesajul nu a putut fi trimis. Scrie-mi direct la office@florensmedia.ro sau sună la +40 745 022 230.');
-        } finally { submitBtn.disabled = false; submitBtn.textContent = label; }
-      });
-
-      // 5. Back to top
-      const top = document.getElementById('scrollTopBtn');
-      window.addEventListener('scroll', function () {
-        const show = window.scrollY > 500;
-        top.classList.toggle('opacity-0', !show);
-        top.classList.toggle('pointer-events-none', !show);
-        top.classList.toggle('opacity-100', show);
-      });
-      top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-    })();
-  </script>
+  (function cadru(){
+    ctx.clearRect(0,0,W,H);
+    for (var i = 0; i < fulgi.length; i++){
+      var f = fulgi[i];
+      f.y += f.v; f.s += 0.012; f.x += Math.sin(f.s)*f.amp; f.a += f.va; f.t += 0.03;
+      if (f.y > H + 20) { f.y = -20; f.x = Math.random()*W; }
+      ctx.save();
+      ctx.globalAlpha = f.o * (0.85 + 0.15*Math.sin(f.t));
+      ctx.translate(f.x, f.y); ctx.rotate(f.a);
+      ctx.drawImage(f.img, -f.img.width/2, -f.img.height/2);
+      ctx.restore();
+    }
+    requestAnimationFrame(cadru);
+  })();
+});
+</script>
 </body>
 </html>
