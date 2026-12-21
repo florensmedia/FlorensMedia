@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlanX by Florens Media — software de media planning TV și Radio</title>
+  <meta name="description" content="PlanX: aplicație desktop pentru planificarea, evaluarea și monitorizarea campaniilor TV și Radio. Estimări pe audiențe măsurate, corectate cu sezonalitatea. Datele rămân pe calculatorul plannerului." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+
+  <!-- CSS Tailwind compilat (fără CDN) -->
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-3{bottom:.75rem}.bottom-4{bottom:1rem}.right-3{right:.75rem}.right-4{right:1rem}.top-0{top:0}.z-40{z-index:40}.z-50{z-index:50}.mx-1\.5{margin-left:.375rem;margin-right:.375rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:.25rem}.mb-1\.5{margin-bottom:.375rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-14{margin-bottom:3.5rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:.25rem}.mt-0\.5{margin-top:.125rem}.mt-10{margin-top:2.5rem}.mt-11{margin-top:2.75rem}.mt-12{margin-top:3rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.aspect-\[16\/10\]{aspect-ratio:16/10}.aspect-\[1794\/1584\]{aspect-ratio:1794/1584}.aspect-video{aspect-ratio:16/9}.h-16{height:4rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-7{height:1.75rem}.h-9{height:2.25rem}.h-\[18px\]{height:18px}.h-auto{height:auto}.h-full{height:100%}.w-10{width:2.5rem}.w-16{width:4rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-7{width:1.75rem}.w-9{width:2.25rem}.w-\[18px\]{width:18px}.w-full{width:100%}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-xl{max-width:36rem}.shrink-0{flex-shrink:0}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.scroll-mt-28{scroll-margin-top:7rem}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-12{gap:3rem}.gap-14{gap:3.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.gap-8{gap:2rem}.space-y-0>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0px*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.space-y-7>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.75rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.self-center{align-self:center}.overflow-hidden{overflow:hidden}.overflow-x-hidden{overflow-x:hidden}.scroll-smooth{scroll-behavior:smooth}.whitespace-nowrap{white-space:nowrap}.text-wrap{text-wrap:wrap}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-copper\/50{border-color:hsla(26,43%,59%,.5)}.border-copper\/60{border-color:hsla(26,43%,59%,.6)}.border-cream\/15{border-color:hsla(42,31%,94%,.15)}.border-cream\/20{border-color:hsla(42,31%,94%,.2)}.border-cream\/25{border-color:hsla(42,31%,94%,.25)}.border-cream\/30{border-color:hsla(42,31%,94%,.3)}.border-cream\/35{border-color:hsla(42,31%,94%,.35)}.border-cream\/45{border-color:hsla(42,31%,94%,.45)}.border-ink\/15{border-color:rgba(22,22,20,.15)}.bg-\[\#0E1E1A\]\/95{background-color:rgba(14,30,26,.95)}.bg-charcoal{--tw-bg-opacity:1;background-color:rgb(28 28 26/var(--tw-bg-opacity,1))}.bg-charcoal\/50{background-color:rgba(28,28,26,.5)}.bg-copper\/10{background-color:hsla(26,43%,59%,.1)}.bg-copper\/15{background-color:hsla(26,43%,59%,.15)}.bg-cream{--tw-bg-opacity:1;background-color:rgb(244 241 234/var(--tw-bg-opacity,1))}.bg-cream\/10{background-color:hsla(42,31%,94%,.1)}.bg-cream\/\[0\.03\]{background-color:hsla(42,31%,94%,.03)}.bg-forest{--tw-bg-opacity:1;background-color:rgb(35 55 46/var(--tw-bg-opacity,1))}.bg-matte{--tw-bg-opacity:1;background-color:rgb(20 20 18/var(--tw-bg-opacity,1))}.bg-matte\/5{background-color:rgba(20,20,18,.05)}.bg-matte\/80{background-color:rgba(20,20,18,.8)}.bg-matte\/90{background-color:rgba(20,20,18,.9)}.bg-matte\/95{background-color:rgba(20,20,18,.95)}.bg-transparent{background-color:transparent}.bg-white\/60{background-color:hsla(0,0%,100%,.6)}.bg-gradient-to-br{background-image:linear-gradient(to bottom right,var(--tw-gradient-stops))}.from-\[\#1A1A18\]{--tw-gradient-from:#1a1a18 var(--tw-gradient-from-position);--tw-gradient-to:rgba(26,26,24,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-matte{--tw-gradient-to:rgba(20,20,18,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#141412 var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-\[\#10100E\]{--tw-gradient-to:#10100e var(--tw-gradient-to-position)}.object-contain{-o-object-fit:contain;object-fit:contain}.object-cover{-o-object-fit:cover;object-fit:cover}.object-left-top{-o-object-position:left top;object-position:left top}.p-1\.5{padding:.375rem}.p-2{padding:.5rem}.p-2\.5{padding:.625rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-7{padding:1.75rem}.p-8{padding:2rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.px-9{padding-left:2.25rem;padding-right:2.25rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-20{padding-top:5rem;padding-bottom:5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.py-9{padding-top:2.25rem;padding-bottom:2.25rem}.pb-10{padding-bottom:2.5rem}.pb-14{padding-bottom:3.5rem}.pb-20{padding-bottom:5rem}.pl-6{padding-left:1.5rem}.pt-12{padding-top:3rem}.pt-14{padding-top:3.5rem}.pt-2{padding-top:.5rem}.pt-7{padding-top:1.75rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-light{font-weight:300}.font-medium{font-weight:500}.font-normal{font-weight:400}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-\[1\.2\]{line-height:1.2}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.tracking-\[0\.12em\]{letter-spacing:.12em}.tracking-\[0\.14em\]{letter-spacing:.14em}.tracking-\[0\.16em\]{letter-spacing:.16em}.tracking-\[0\.18em\]{letter-spacing:.18em}.text-bodydark{--tw-text-opacity:1;color:rgb(184 181 173/var(--tw-text-opacity,1))}.text-bodydark\/60{color:hsla(44,7%,70%,.6)}.text-bodydark\/75{color:hsla(44,7%,70%,.75)}.text-bodydark\/80{color:hsla(44,7%,70%,.8)}.text-bodylight{--tw-text-opacity:1;color:rgb(74 72 66/var(--tw-text-opacity,1))}.text-copper{--tw-text-opacity:1;color:rgb(196 146 107/var(--tw-text-opacity,1))}.text-cream{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.text-cream\/55{color:hsla(42,31%,94%,.55)}.text-cream\/60{color:hsla(42,31%,94%,.6)}.text-cream\/65{color:hsla(42,31%,94%,.65)}.text-cream\/70{color:hsla(42,31%,94%,.7)}.text-cream\/75{color:hsla(42,31%,94%,.75)}.text-cream\/80{color:hsla(42,31%,94%,.8)}.text-cream\/90{color:hsla(42,31%,94%,.9)}.text-ink{--tw-text-opacity:1;color:rgb(22 22 20/var(--tw-text-opacity,1))}.text-ink\/70{color:rgba(22,22,20,.7)}.text-matte{--tw-text-opacity:1;color:rgb(20 20 18/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgba(0,0,0,.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color)}.shadow-2xl,.shadow-md{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.outline{outline-style:solid}.drop-shadow-2xl{--tw-drop-shadow:drop-shadow(0 25px 25px rgba(0,0,0,.15))}.drop-shadow-2xl,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.grayscale{--tw-grayscale:grayscale(100%)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px)}.backdrop-blur-md,.backdrop-blur-sm{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.duration-500{transition-duration:.5s}.selection\:bg-copper\/30 ::-moz-selection{background-color:hsla(26,43%,59%,.3)}.selection\:bg-copper\/30 ::selection{background-color:hsla(26,43%,59%,.3)}.selection\:text-cream ::-moz-selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:text-cream ::selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:bg-copper\/30::-moz-selection{background-color:hsla(26,43%,59%,.3)}.selection\:bg-copper\/30::selection{background-color:hsla(26,43%,59%,.3)}.selection\:text-cream::-moz-selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.selection\:text-cream::selection{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.hover\:border-copper:hover{--tw-border-opacity:1;border-color:rgb(196 146 107/var(--tw-border-opacity,1))}.hover\:bg-copper:hover{--tw-bg-opacity:1;background-color:rgb(196 146 107/var(--tw-bg-opacity,1))}.hover\:bg-cream:hover{--tw-bg-opacity:1;background-color:rgb(244 241 234/var(--tw-bg-opacity,1))}.hover\:text-copper:hover{--tw-text-opacity:1;color:rgb(196 146 107/var(--tw-text-opacity,1))}.hover\:text-cream:hover{--tw-text-opacity:1;color:rgb(244 241 234/var(--tw-text-opacity,1))}.hover\:text-forest:hover{--tw-text-opacity:1;color:rgb(35 55 46/var(--tw-text-opacity,1))}.hover\:text-ink:hover{--tw-text-opacity:1;color:rgb(22 22 20/var(--tw-text-opacity,1))}.hover\:text-matte:hover{--tw-text-opacity:1;color:rgb(20 20 18/var(--tw-text-opacity,1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-copper\/50:focus{--tw-ring-color:hsla(26,43%,59%,.5)}.group:hover .group-hover\:translate-y-0\.5{--tw-translate-y:0.125rem}.group:hover .group-hover\:scale-\[1\.03\],.group:hover .group-hover\:translate-y-0\.5{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.03\]{--tw-scale-x:1.03;--tw-scale-y:1.03}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width:640px){.sm\:mb-10{margin-bottom:2.5rem}.sm\:mb-12{margin-bottom:3rem}.sm\:mb-14{margin-bottom:3.5rem}.sm\:mb-16{margin-bottom:4rem}.sm\:mt-10{margin-top:2.5rem}.sm\:mt-12{margin-top:3rem}.sm\:mt-14{margin-top:3.5rem}.sm\:mt-4{margin-top:1rem}.sm\:h-20{height:5rem}.sm\:w-20{width:5rem}.sm\:w-auto{width:auto}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:justify-start{justify-content:flex-start}.sm\:gap-10{gap:2.5rem}.sm\:gap-8{gap:2rem}.sm\:self-auto{align-self:auto}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:p-9{padding:2.25rem}.sm\:px-10{padding-left:2.5rem;padding-right:2.5rem}.sm\:px-7{padding-left:1.75rem;padding-right:1.75rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-12{padding-top:3rem;padding-bottom:3rem}.sm\:py-28{padding-top:7rem;padding-bottom:7rem}.sm\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.sm\:pb-16{padding-bottom:4rem}.sm\:pb-24{padding-bottom:6rem}.sm\:pt-14{padding-top:3.5rem}.sm\:pt-16{padding-top:4rem}.sm\:pt-20{padding-top:5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:1024px){.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-6{grid-column:span 6/span 6}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:gap-10{gap:2.5rem}.lg\:gap-16{gap:4rem}.lg\:px-12{padding-left:3rem;padding-right:3rem}.lg\:pb-32{padding-bottom:8rem}.lg\:pt-28{padding-top:7rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-5xl{font-size:3rem;line-height:1}.lg\:text-\[2\.75rem\]{font-size:2.75rem}.lg\:text-\[2\.85rem\]{font-size:2.85rem}}@media (min-width:1280px){.xl\:flex{display:flex}.xl\:hidden{display:none}.xl\:px-9{padding-left:2.25rem;padding-right:2.25rem}}</style>
+
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background-color: #141412; color: #F4F1EA; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    h1, h2, h3, h4, .font-editorial { font-family: 'Newsreader', Georgia, serif; line-height: 1.2; letter-spacing: -0.015em; }
+    .eyebrow { font-family: 'Inter', sans-serif; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; }
+    .hairline-light { border-color: rgba(20, 20, 18, 0.14); }
+    .hairline-dark { border-color: rgba(244, 241, 234, 0.12); }
+    .editorial-input { background: transparent; border: none; border-bottom: 1px solid rgba(244, 241, 234, 0.28); color: #F4F1EA; padding: 0.75rem 0; width: 100%; font-size: 0.95rem; border-radius: 0; transition: border-color 0.2s ease; }
+    .editorial-input:focus { outline: none; border-bottom-color: #C4926B; }
+    .editorial-input::placeholder { color: rgba(244, 241, 234, 0.38); }
+    .editorial-select option { background-color: #23372E; color: #F4F1EA; }
+    .fade-swap { animation: fadeSwap 0.3s ease-out; }
+    @keyframes fadeSwap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    details summary { list-style: none; cursor: pointer; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-plus { transform: rotate(45deg); }
+    .faq-plus { transition: transform 0.2s ease; }
+    .feature-list li { position: relative; padding-left: 1.1rem; }
+    .feature-list li::before { content: ''; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 9999px; background: #C4926B; }
+
+    /* Hero */
+    .hero-bg { background: radial-gradient(120% 90% at 80% 40%, #23372E 0%, #172B24 45%, #0E1E1A 100%); }
+    .hero-rings { position:absolute; right:-18%; top:50%; width:1100px; height:1100px; transform:translateY(-50%); border-radius:9999px; pointer-events:none;
+      background: repeating-radial-gradient(circle at center, rgba(244,241,234,0.045) 0 1px, transparent 1px 46px);
+      -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 70%); mask-image: radial-gradient(circle, #000 35%, transparent 70%); }
+    .hero-title-main { font-size: clamp(2.75rem, 6vw, 5rem); line-height: 1.04; letter-spacing: -0.025em; }
+    .hero-title-main em { font-style: italic; padding-right: 0.06em; }
+    .hero-title-sub { font-size: clamp(1.3rem, 2.2vw, 2rem); line-height: 1.22; letter-spacing: -0.015em; text-wrap: balance; }
+    @media (min-width: 640px) and (max-width: 1023px) { .hero-title-main { font-size: 4.5rem; } .hero-title-sub { font-size: 1.7rem; } .hero-shot { max-width: 680px; margin: 0 auto; } }
+    @media (min-width: 1024px) { .hero-shot { margin-right: -2rem; } }
+    @media (min-width: 1280px) { .hero-shot { margin-right: -5rem; } }
+    .planx { text-transform: none; letter-spacing: 0.03em; }
+    .planx-x { font-weight: 600; }
+  </style>
+</head>
+<body class="overflow-x-hidden selection:bg-copper/30 selection:text-cream">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-[#0E1E1A]/95 backdrop-blur-md border-b hairline-dark">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="font-editorial text-sm sm:text-base tracking-[0.16em] uppercase text-cream hover:text-copper transition-colors whitespace-nowrap">
+        FLORENS MEDIA <span class="text-copper mx-1.5">·</span> <span class="planx">Plan<span class="planx-x">X</span></span>
+      </a>
+      <nav class="hidden xl:flex items-center gap-6 text-xs tracking-[0.12em] uppercase text-bodydark">
+        <a href="#module" class="hover:text-cream transition-colors">Module</a>
+        <a href="#securitate" class="hover:text-cream transition-colors">Securitate</a>
+        <a href="#instalare" class="hover:text-cream transition-colors">Instalare</a>
+        <a href="#testare" class="hover:text-cream transition-colors">Testare</a>
+        <a href="#contact" class="hover:text-cream transition-colors">Contact</a>
+        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="pl-6 border-l hairline-dark text-bodydark/75 hover:text-copper transition-colors whitespace-nowrap">← florensmedia.ro</a>
+      </nav>
+      <button id="mobileMenuBtn" type="button" aria-label="Deschide meniul" aria-expanded="false" class="xl:hidden p-2.5 rounded-full border border-cream/25 text-cream hover:border-copper transition-colors">
+        <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" /></svg>
+        <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" /></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden xl:hidden bg-charcoal border-t hairline-dark">
+      <div class="px-6 py-6 flex flex-col gap-3 text-xs tracking-[0.14em] uppercase text-bodydark">
+        <a href="#module" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Module</a>
+        <a href="#securitate" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Securitate</a>
+        <a href="#instalare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Instalare</a>
+        <a href="#testare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Testare</a>
+        <a href="#contact" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Contact</a>
+        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="py-2.5 text-copper">← florensmedia.ro</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="top" class="hero-bg relative overflow-hidden text-cream">
+    <div class="hero-rings" aria-hidden="true"></div>
+    <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-14 pb-20 sm:pt-20 sm:pb-24 lg:pt-28 lg:pb-32">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-10 items-center">
+
+        <!-- Text -->
+        <div class="lg:col-span-6">
+          <p class="eyebrow text-copper mb-8 sm:mb-10">
+            SOFTWARE DE PLANNING TV &amp; RADIO
+          </p>
+
+          <h1 class="font-editorial font-normal text-cream">
+            <span class="hero-title-main block">De la&nbsp;brief <span class="whitespace-nowrap">la&nbsp;plan</span></span>
+            <span class="hero-title-sub block mt-3 sm:mt-4 text-cream/90">— fără ore pierdute între InstarAnalytics și&nbsp;Excel.</span>
+          </h1>
+
+          <p class="mt-8 sm:mt-10 text-base sm:text-lg text-cream/75 leading-relaxed max-w-xl font-light">
+            PlanX reunește datele de audiență, bugetul și condițiile negociate cu fiecare stație. Construiești planul, compari variante, evaluezi rezultatele și generezi comenzile către stații.
+          </p>
+
+          <div class="mt-11 sm:mt-14 flex flex-col sm:flex-row items-stretch sm:items-center gap-6 sm:gap-8">
+            <a href="#contact" class="inline-flex items-center justify-center whitespace-nowrap px-8 xl:px-9 py-4 sm:py-5 rounded-full bg-cream text-matte text-xs tracking-[0.18em] uppercase font-medium hover:bg-copper transition-colors">
+              PROGRAMEAZĂ UN DEMO
+            </a>
+            <a href="#module" class="group inline-flex items-center justify-center sm:justify-start gap-3 py-2 whitespace-nowrap text-xs tracking-[0.18em] uppercase text-cream border-b border-cream/35 hover:text-copper hover:border-copper transition-colors self-center sm:self-auto">
+              DESCOPERĂ <span class="planx">Plan<span class="planx-x">X</span></span>
+              <svg class="w-4 h-4 transition-transform group-hover:translate-y-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M6 13l6 6 6-6" /></svg>
+            </a>
+          </div>
+
+          <p class="mt-10 sm:mt-12 flex items-start gap-3 text-sm text-cream/65 leading-relaxed max-w-lg">
+            <svg class="w-[18px] h-[18px] mt-0.5 shrink-0 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path stroke-linecap="round" d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5" /></svg>
+            <span>Datele și condițiile comerciale rămân local. Nu pleacă din agenție.</span>
+          </p>
+        </div>
+
+        <!-- Captură reală PlanX.
+             Înlocuiește assets/planx-hero-tv-radio-v2.png cu orice captură (PNG cu fundal transparent arată cel mai bine).
+             Dacă fișierul lipsește, apare un cadru gol, fără interfață inventată. -->
+        <div class="lg:col-span-6">
+          <figure class="hero-shot relative">
+            <img src="assets/planx-hero-tv-radio-v2.png"
+                 alt="PlanX: Summary-ul unei campanii TV și station sheet-ul unei campanii radio"
+                 width="1794" height="1584"
+                 class="w-full h-auto drop-shadow-2xl"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="hero-shot-empty hidden aspect-[1794/1584] w-full rounded-2xl border border-dashed border-cream/25 bg-cream/[0.03] flex-col items-center justify-center text-center p-8">
+              <p class="eyebrow text-copper mb-2">CAPTURĂ <span class="planx">Plan<span class="planx-x">X</span></span></p>
+              <p class="text-xs text-cream/55 font-mono">assets/planx-hero-tv-radio-v2.png</p>
+            </div>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 01 · MODULE ===================== -->
+  <section id="module" class="bg-cream text-ink py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-10 border-b hairline-light">
+        <div>
+          <p class="eyebrow text-copper mb-2">01 · CE FACE <span class="planx">Plan<span class="planx-x">X</span></span></p>
+          <p class="text-sm text-bodylight">Două module în aceeași aplicație, TV și Radio: le folosești pe amândouă sau doar pe unul. Mai jos vezi fluxul de lucru, demo-ul video și capturi pentru fiecare.</p>
+        </div>
+        <div class="inline-flex p-1.5 rounded-full bg-matte/5 border hairline-light self-start sm:self-auto" role="tablist" aria-label="Module PlanX">
+          <button id="tab-tv" type="button" role="tab" aria-selected="true" aria-controls="panel-tv" class="px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all bg-matte text-cream shadow-sm"><span class="planx">Plan<span class="planx-x">X</span></span> TV</button>
+          <button id="tab-radio" type="button" role="tab" aria-selected="false" aria-controls="panel-radio" class="px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all text-ink/70 hover:text-ink"><span class="planx">Plan<span class="planx-x">X</span></span> Radio</button>
+        </div>
+      </div>
+
+      <!-- ---------- PANEL TV ---------- -->
+      <div id="panel-tv" role="tabpanel" aria-labelledby="tab-tv" class="pt-12 sm:pt-16 fade-swap">
+        <div class="mb-12 sm:mb-14">
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.85rem] text-ink font-normal leading-[1.2] mb-6">
+            Planul TV pornește de la audiența fiecărui break.
+          </h2>
+          <p class="text-bodylight text-base sm:text-lg leading-relaxed">
+            PlanX TV lucrează direct cu InstarAnalytics, pe licența agenției. Preia audiențele pe break-uri, pe targetul de brand și pe targetul de vânzare al fiecărei stații, aplică deal-urile și construiește planul. Apoi calculează reach-ul și urmărește difuzarea față de plan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pb-14 sm:pb-16 border-b hairline-light">
+          <div>
+            <p class="eyebrow text-copper mb-3">01 · PLANIFICARE</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Bugetul împărțit cu logică de planner</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li><strong class="font-medium text-ink">Main plan</strong>: fiecare stație primește cota de buget pe care o alegi.</li>
+              <li><strong class="font-medium text-ink">Proposal</strong>: cel mai mic cost per TRP, în limitele setate.</li>
+              <li><strong class="font-medium text-ink">Maintenance plan</strong>: TRP-ul cel mai ieftin, între flight-urile principale.</li>
+              <li>Limite pe stație și daypart, minim prime time, spoturi pe zi, oră și program, prag minim de audiență, premium positions.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow text-copper mb-3">02 · DEAL-URI ȘI EDITARE</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Modifici planul, cifrele se recalculează singure</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li>CPP, prime time, discounturi, suprataxe de poziție și de program, pe fiecare stație.</li>
+              <li>Station sheet pe break-uri × zile: schimbi spoturi, totalurile se actualizează imediat.</li>
+              <li>Find &amp; Replace pe creații, pe stații și perioade alese.</li>
+              <li>Paste spots from Excel: preiei în PlanX un plan existent din Excel, organizat pe break-uri și zile, cu verificarea automată a numărului de spoturi.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow text-copper mb-3">03 · REACH, EXPORT, MONITORING</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Din plan în comenzi, apoi în post-buy</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li>Reach 1+, 2+, 3+ pe planul final, prin analiza de reach din InstarAnalytics.</li>
+              <li>Export pentru client și comanda fiecărei stații, în Excel, fără formulele interne.</li>
+              <li>Monitoring: spoturile difuzate, încărcate din InstarAnalytics și comparate cu planul (TRP, cost, poziții, creații), cu alerte la abateri.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Estimarea audiențelor TV (doar în modulul TV) -->
+        <div id="estimare" class="mt-12 sm:mt-14 rounded-2xl bg-forest text-cream px-6 py-9 sm:px-10 sm:py-12 lg:px-12 scroll-mt-28">
+          <p class="eyebrow text-copper mb-4">ESTIMAREA AUDIENȚELOR TV</p>
+          <h3 class="font-editorial text-2xl sm:text-3xl lg:text-4xl text-cream font-normal leading-[1.2] mb-10 sm:mb-12">
+            Tu setezi strategia. PlanX ține cont de perioada anului și de stațiile mici.
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
+        <div class="pt-7 border-t border-cream/20">
+          <p class="eyebrow text-copper mb-3">01 · SEZONALITATEA</p>
+          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Estimări care țin cont de perioada anului</h3>
+          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
+            Audiențele nu livrează la fel în fiecare lună. Estimarea PlanX ține cont de sezonalitate, iar corecția se vede în plan și poate fi modificată oricând.
+          </p>
+        </div>
+        <div class="pt-7 border-t border-cream/20">
+          <p class="eyebrow text-copper mb-3">02 · STAȚIILE MICI</p>
+          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Estimări stabile și pe stațiile de nișă</h3>
+          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
+            Pe stațiile mici, audiențele pot varia mult de la o oră la alta fără un motiv real. PlanX le stabilizează, ca planul să nu fie construit pe zgomot statistic.
+          </p>
+        </div>
+        <div class="pt-7 border-t border-cream/20">
+          <p class="eyebrow text-copper mb-3">03 · LOAD PATTERNS</p>
+          <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Pornești de la cum se planifică în categorie</h3>
+          <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
+            Distribuția pe stații, dayparts și săptămâni poate porni de la campanii reale din aceeași categorie. Apoi o ajustezi după brief.
+          </p>
+        </div>
+      </div>
+        </div>
+
+        <div class="pt-12 sm:pt-14">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <p class="eyebrow text-copper">DEMO VIDEO — <span class="planx">Plan<span class="planx-x">X</span></span> TV</p>
+            <span class="text-xs text-bodylight">Audiențe din InstarAnalytics → plan → buget nou → export → monitoring</span>
+          </div>
+          <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-matte border border-ink/15 shadow-sm mb-8">
+            <video class="w-full h-full object-contain bg-matte" controls playsinline preload="metadata" poster="assets/tv-poster-53s.jpg">
+              <source src="assets/planx-tv-demo-53s-muzica.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX TV — Summary" data-asset="assets/tv-screen-1-v2.webp"
+              data-caption="Bugetul, GRP, TRP, CPP și ponderea prime time ale planului, recalculate la fiecare modificare.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/tv-screen-1-v2.webp" alt="Summary în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">01 · Summary</p></div>
+            </button>
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX TV — Station sheet" data-asset="assets/tv-screen-2-v2.webp"
+              data-caption="Planul unei stații pe break-uri × zile, cu costul și TRP-ul recalculate la fiecare modificare.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/tv-screen-2-v2.webp" alt="Station sheet în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">02 · Station sheet</p></div>
+            </button>
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX TV — Monitoring" data-asset="assets/tv-screen-3-v2.webp"
+              data-caption="Spoturile difuzate comparate cu planul: buget, TRP și GRP la zi, estimarea la final și situația pe fiecare stație.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/tv-screen-3-v2.webp" alt="Monitoring în PlanX TV" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">03 · Monitoring</p></div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---------- PANEL RADIO ---------- -->
+      <div id="panel-radio" role="tabpanel" aria-labelledby="tab-radio" class="hidden pt-12 sm:pt-16 fade-swap">
+        <div class="mb-12 sm:mb-14">
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.85rem] text-ink font-normal leading-[1.2] mb-6">
+            Clientul cere altă variantă de buget? Planul se reface în câteva secunde.
+          </h2>
+          <p class="text-bodylight text-base sm:text-lg leading-relaxed">
+            În Excel, fiecare variantă de buget înseamnă spoturi mutate de mână pe stații și ore. PlanX Radio pornește de la rate card, deal-uri și audiențele SAR, împarte bugetul pe stații și intervale orare, și arată imediat GRP-ul, reach-ul și costul fiecărei variante.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10 pb-14 sm:pb-16 border-b hairline-light">
+          <div>
+            <p class="eyebrow text-copper mb-3">01 · PLANIFICARE PE BUGET</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Budget % sau spots / day</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li>Alegi stațiile și cota de buget a fiecăreia, sau numărul de spoturi pe zi.</li>
+              <li>Run: planul complet pe stații, zile și ore, fără să depășească bugetul.</li>
+              <li>Schimbi bugetul, dai Run din nou, ai varianta nouă.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow text-copper mb-3">02 · DEAL-URI REALE</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Rate card, discount, free weekend, preț fix</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li>Rate card-ul pe stații și ore, cu coeficienți pe durata spotului.</li>
+              <li>Discount, spoturi free în weekend și preț fix pe spot, acolo unde stația îl oferă.</li>
+              <li>Șabloane de buget, refolosite de la o campanie la alta.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow text-copper mb-3">03 · REZULTAT ȘI COMENZI</p>
+            <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Summary, station sheet, export</h3>
+            <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
+              <li>Summary: buget, GRP, reach, cost per stație și discount efectiv.</li>
+              <li>Grila pe stații, editabilă spot cu spot.</li>
+              <li>Export: planul pentru client și comenzile pentru stații.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-12 sm:pt-14">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+            <p class="eyebrow text-copper">DEMO VIDEO — <span class="planx">Plan<span class="planx-x">X</span></span> RADIO</p>
+            <span class="text-xs text-bodylight">Bugetul se schimbă → Run → planul refăcut → export</span>
+          </div>
+          <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-matte border border-ink/15 shadow-sm mb-8">
+            <video class="w-full h-full object-contain bg-matte" controls playsinline preload="metadata" poster="assets/radio-poster-v4.jpg">
+              <source src="assets/planx-radio-demo-50s-muzica.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX Radio — Station sheet" data-asset="assets/radio-screen-1-v2.webp"
+              data-caption="Grila unei stații pe ore și zile: spoturile plătite și cele gratuite (în verde), cu bugetul și GRP-ul pe fiecare oră.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/radio-screen-1-v2.webp" alt="Station sheet în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">01 · Station sheet</p></div>
+            </button>
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX Radio — Summary" data-asset="assets/radio-screen-2-v2.webp"
+              data-caption="Bugetul, spoturile, GRP-ul, reach-ul estimat și discountul efectiv, pe campanie și pe fiecare execuție.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/radio-screen-2-v2.webp" alt="Summary în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">02 · Summary</p></div>
+            </button>
+            <button type="button" class="screenshot-trigger group text-left rounded-2xl border hairline-light bg-white/60 overflow-hidden hover:border-copper transition-all focus:outline-none focus:ring-2 focus:ring-copper/50"
+              data-title="PlanX Radio — Export" data-asset="assets/radio-screen-3-v2.webp"
+              data-caption="Situația pe stații și flowchart-ul pe zile; planul pentru client și comenzile pentru stații ies direct în Excel.">
+              <div class="relative aspect-[16/10] bg-matte/95 overflow-hidden">
+                <img src="assets/radio-screen-3-v2.webp" alt="Export în PlanX Radio" class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-matte/80 text-[10px] tracking-[0.12em] uppercase text-cream/90 opacity-0 group-hover:opacity-100 transition-opacity">Click pentru mărire ↗</span>
+              </div>
+              <div class="p-4 sm:p-5"><p class="font-editorial text-lg text-ink font-normal">03 · Client plan &amp; station orders</p></div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 · SECURITATE ===================== -->
+  <section id="securitate" class="bg-matte text-cream py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="mb-14 sm:mb-16">
+        <p class="eyebrow text-copper mb-4">02 · DATELE ȘI SECURITATEA</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-cream font-normal leading-[1.2]">
+          Deal-urile agenției rămân pe calculatorul plannerului.
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
+        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
+          <p class="eyebrow text-copper mb-3">01</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Fără cloud, fără conturi</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">PlanX nu are server și nu cere cont. Citește și scrie doar în folderele alese de utilizator: folderul campaniei și folderul InstarAnalytics.</p>
+        </div>
+        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
+          <p class="eyebrow text-copper mb-3">02</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Datele de audiență rămân pe licența voastră</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">PlanX nu vine cu audiențe și nu le trimite nicăieri. Folosește exporturile din InstarAnalytics și datele SAR pe care agenția le are deja, pe propriile licențe.</p>
+        </div>
+        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
+          <p class="eyebrow text-copper mb-3">03</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Licență legată de calculator</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Cheia de licență funcționează doar pe calculatorul pentru care a fost emisă, cu parolă la fiecare pornire. Planurile salvate se deschid doar cu o licență validă, deci un fișier trimis din greșeală nu poate fi citit în afara agenției.</p>
+        </div>
+        <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
+          <p class="eyebrow text-copper mb-3">04</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Exporturi curate pentru client</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Planul pentru client și comenzile pentru stații ies formatate, fără formulele și calculele interne ale agenției.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 · INSTALARE ===================== -->
+  <section id="instalare" class="bg-cream text-ink py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+        <div class="lg:col-span-5">
+          <p class="eyebrow text-copper mb-4">03 · INSTALARE</p>
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-ink font-normal leading-[1.2] mb-6">
+            Nu se instalează. Dezarhivezi și pornești.
+          </h2>
+          <p class="text-bodylight text-base leading-relaxed mb-8">
+            PlanX e un program portabil: un folder cu PlanX.exe. Nu are nevoie de drepturi de administrator, deci de obicei nu e nevoie nici de IT.
+          </p>
+          <div class="rounded-2xl border hairline-light bg-white/60 p-6">
+            <p class="eyebrow text-copper mb-4">CE ÎȚI TREBUIE</p>
+            <ul class="feature-list space-y-2.5 text-sm text-bodylight leading-relaxed">
+              <li>Windows 10 sau 11 (componenta Microsoft Edge WebView2 e deja inclusă)</li>
+              <li>Pentru PlanX TV: InstarAnalytics instalat, pe licența agenției</li>
+              <li>Pentru PlanX Radio: rate card-ul, deal-urile și audiențele SAR, în Excel</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lg:col-span-7">
+          <ol class="space-y-0">
+            <li class="flex gap-5 py-6 border-t hairline-light">
+              <span class="font-editorial text-3xl text-copper w-10 shrink-0">1</span>
+              <div>
+                <h3 class="font-editorial text-xl text-ink mb-1.5">Dezarhivezi folderul PlanX</h3>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Oriunde pe calculator, de exemplu în Documents. Faci o scurtătură pe desktop către PlanX.exe.</p>
+              </div>
+            </li>
+            <li class="flex gap-5 py-6 border-t hairline-light">
+              <span class="font-editorial text-3xl text-copper w-10 shrink-0">2</span>
+              <div>
+                <h3 class="font-editorial text-xl text-ink mb-1.5">Activezi licența</h3>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">La prima pornire, PlanX afișează codul calculatorului. Îl copiezi și ni-l trimiți; primești cheia de licență și, separat, parola. Le introduci o singură dată, apoi se cere doar parola.</p>
+              </div>
+            </li>
+            <li class="flex gap-5 py-6 border-t hairline-light">
+              <span class="font-editorial text-3xl text-copper w-10 shrink-0">3</span>
+              <div>
+                <h3 class="font-editorial text-xl text-ink mb-1.5">Alegi folderul InstarAnalytics</h3>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">O singură dată, de obicei C:\Infosys+. PlanX își găsește singur subfolderele de export. Primești analizele și batch-urile InstarAnalytics gata făcute; schimbi doar brandul și targeturile de cumpărare ale stațiilor.</p>
+              </div>
+            </li>
+            <li class="flex gap-5 py-6 border-t border-b hairline-light">
+              <span class="font-editorial text-3xl text-copper w-10 shrink-0">4</span>
+              <div>
+                <h3 class="font-editorial text-xl text-ink mb-1.5">Faci primul plan</h3>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Campania, deal-urile, Run. La demo parcurgem împreună un brief real al vostru.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 05 · TESTARE ===================== -->
+  <section id="testare" class="bg-matte text-cream py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="mb-14 sm:mb-16">
+        <p class="eyebrow text-copper mb-4">04 · CUM FUNCȚIONEAZĂ TESTAREA</p>
+        <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-cream font-normal leading-[1.2]">
+          Testați 30 de zile gratuit.
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
+        <div class="pt-7 border-t hairline-dark">
+          <p class="eyebrow text-copper mb-3">01</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Demo de 15 minute</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Parcurgem fluxul pentru TV, Radio sau ambele, pe felul în care lucrează echipa voastră, și stabilim ce trebuie adaptat.</p>
+        </div>
+        <div class="pt-7 border-t hairline-dark">
+          <p class="eyebrow text-copper mb-3">02</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">30 de zile pe calculatoarele voastre</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Primiți licențe de evaluare și testați PlanX. Vă ajutăm la pornire și la configurarea InstarAnalytics.</p>
+        </div>
+        <div class="pt-7 border-t hairline-dark">
+          <p class="eyebrow text-copper mb-3">03</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Decideți după rezultate</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Dacă PlanX vă scurtează timpul de lucru, continuăm. Dacă nu, licența expiră și nu aveți nicio obligație.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 06 · FAQ + DESPRE ===================== -->
+  <section id="intrebari" class="bg-cream text-ink py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+      <div class="lg:col-span-5">
+        <p class="eyebrow text-copper mb-4">05 · DE UNDE VINE <span class="planx">Plan<span class="planx-x">X</span></span></p>
+        <h2 class="font-editorial text-3xl sm:text-4xl text-ink font-normal leading-[1.2] mb-6">Pornit din munca de planning, nu din teorie.</h2>
+        <p class="text-bodylight text-base leading-relaxed">
+          PlanX e dezvoltat de Florens Media Strategy, pe baza a peste 20 de ani de lucru în piața media din România: media research, agenții media, televiziune și marketing la client. Fiecare funcție pornește de la o problemă din munca de zi cu zi: audiențe și indici de afinitate greu de estimat pe stațiile mici (rating sub 0,1%), căutarea celui mai bun scenariu de plan pentru bugetul dat, variante de buget refăcute de multe ori, deal-uri complexe greu de aplicat, comenzi către stații pregătite manual.
+        </p>
+      </div>
+      <div class="lg:col-span-7">
+        <p class="eyebrow text-copper mb-4">ÎNTREBĂRI FRECVENTE</p>
+        <div class="border-t hairline-light">
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Merge pe Mac?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Acum PlanX rulează pe Windows 10 și 11. InstarAnalytics rulează oricum pe Windows, iar o variantă pentru Mac e în pregătire.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Am nevoie de InstarAnalytics?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Pentru PlanX TV, da: audiențele, reach-ul și monitoringul vin din InstarAnalytics, pe licența agenției. PlanX Radio lucrează cu fișiere Excel (rate card, deal-uri, audiențe SAR) și nu are nevoie de InstarAnalytics.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Pot importa planurile făcute deja în Excel?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da, la TV, dacă planul e organizat pe break-uri și zile, cu o coloană de spoturi. PlanX verifică automat că numărul de spoturi se potrivește cu fișierul original. Pentru alte formate, ne trimiteți un exemplu și verificăm.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Are nevoie de internet?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Nu. Licența se verifică pe calculator, iar planurile se salvează local. Internetul îl folosești doar ca să primești versiunile noi.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Se poate adapta PlanX la felul în care lucrăm?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da. PlanX se poate adapta la nevoile agenției și ale clienților ei: formatul planului trimis clientului și al comenzilor către stații, importul planurilor existente, targeturile folosite și regulile de planificare. Adaptările le stabilim împreună, la demo sau în perioada de testare.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cum se fac actualizările?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Primești un folder nou cu versiunea actualizată. Planurile salvate și licența rămân valabile. Cu 14 zile înainte de expirarea licenței, PlanX afișează un avertisment.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cine mă ajută dacă apare o problemă?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Suportul îl oferă direct Florens Media, pe email și la telefon. Corecturile vin ca versiuni noi, iar planurile salvate rămân valabile.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 07 · CONTACT ===================== -->
+  <section id="contact" class="bg-forest text-cream py-20 sm:py-28">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
+        <div class="lg:col-span-5">
+          <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] text-cream font-normal leading-[1.2] mb-6">Vrei să vezi PlanX pe un brief al echipei tale?</h2>
+          <p class="text-sm sm:text-base text-cream/80 leading-relaxed mb-10 font-light">Scrie-mi direct sau completează formularul pentru un demo de 15 minute și acces la testarea de 30 de zile.</p>
+          <div class="space-y-6 pt-8 border-t border-cream/15">
+            <div>
+              <p class="eyebrow text-cream/60 mb-1.5">TELEFON</p>
+              <a href="tel:+40745022230" class="font-editorial text-2xl text-cream hover:text-copper transition-colors">+40 745 022 230</a>
+            </div>
+            <div>
+              <p class="eyebrow text-cream/60 mb-1.5">EMAIL</p>
+              <a href="mailto:office@florensmedia.ro" class="font-editorial text-2xl text-cream hover:text-copper transition-colors break-all">office@florensmedia.ro</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <form id="trialForm" class="space-y-7" novalidate>
+            <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
+              <div>
+                <label for="nume" class="eyebrow text-cream/70 block mb-1">NUME *</label>
+                <input id="nume" name="nume" type="text" required placeholder="Nume și prenume" class="editorial-input" />
+              </div>
+              <div>
+                <label for="companie" class="eyebrow text-cream/70 block mb-1">AGENȚIE / COMPANIE *</label>
+                <input id="companie" name="companie" type="text" required placeholder="Numele agenției sau companiei" class="editorial-input" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
+              <div>
+                <label for="modul" class="eyebrow text-cream/70 block mb-1">MODUL DE INTERES</label>
+                <select id="modul" name="modul" class="editorial-input editorial-select cursor-pointer">
+                  <option value="PlanX TV și Radio">PlanX TV și Radio</option>
+                  <option value="PlanX TV">PlanX TV</option>
+                  <option value="PlanX Radio">PlanX Radio</option>
+                </select>
+              </div>
+              <div>
+                <label for="planneri" class="eyebrow text-cream/70 block mb-1">NUMĂR DE PLANNERI</label>
+                <input id="planneri" name="planneri" type="text" inputmode="numeric" placeholder="ex. 5" class="editorial-input" />
+              </div>
+            </div>
+            <div>
+              <label for="mesaj" class="eyebrow text-cream/70 block mb-1">MESAJ</label>
+              <textarea id="mesaj" name="mesaj" rows="3" placeholder="Opțional: preferi întâi un demo sau direct testarea?" class="editorial-input resize-none"></textarea>
+            </div>
+            <p class="text-xs text-cream/60 leading-relaxed">Datele trimise ajung doar la Florens Media și le folosim ca să te contactăm. Detalii în <a href="https://florensmedia.ro/confidentialitate.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-copper">politica de confidențialitate</a>.</p>
+            <div id="formFeedback" class="hidden rounded-xl px-5 py-4 text-sm leading-relaxed border"></div>
+            <div class="pt-2">
+              <button type="submit" class="w-full sm:w-auto px-9 py-4 rounded-full border border-cream/45 bg-transparent text-cream text-xs tracking-[0.16em] uppercase font-medium hover:bg-cream hover:text-forest transition-all">TRIMITE SOLICITAREA</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-matte text-bodydark py-8 border-t hairline-dark">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col gap-4 text-xs">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <p>© 2026 Florens Media Strategy S.R.L. · PlanX</p>
+        <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="hover:text-copper transition-colors">← florensmedia.ro</a>
+      </div>
+      <p class="text-bodydark/60 leading-relaxed">PlanX nu este afiliat producătorului InstarAnalytics sau studiului de audiență radio SAR și nu include date de audiență; folosește datele pe care utilizatorul le are pe propriile licențe.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-matte/90 backdrop-blur-sm p-4 sm:p-8" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="relative w-full max-w-5xl rounded-2xl border hairline-dark bg-charcoal overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b hairline-dark">
+        <h3 id="lightboxTitle" class="font-editorial text-lg sm:text-xl text-cream font-normal">Captură PlanX</h3>
+        <button id="lightboxClose" type="button" aria-label="Închide previzualizarea" class="p-2 rounded-full border hairline-dark text-bodydark hover:text-cream hover:border-copper transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" /></svg>
+        </button>
+      </div>
+      <div class="p-5 sm:p-7">
+        <div id="lightboxStage" class="aspect-[16/10] w-full rounded-xl bg-matte border hairline-dark flex items-center justify-center overflow-hidden"></div>
+        <p id="lightboxCaption" class="text-xs sm:text-sm text-bodydark leading-relaxed mt-4"></p>
+      </div>
+    </div>
+  </div>
+
+  <button id="scrollTopBtn" type="button" aria-label="Înapoi sus" class="fixed bottom-4 right-4 z-40 w-9 h-9 rounded-full bg-matte/90 border border-copper/50 text-cream flex items-center justify-center shadow-md opacity-0 pointer-events-none transition-all duration-300 hover:bg-copper hover:text-matte">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" /></svg>
+  </button>
+
+  <script>
+    (function () {
+      // 1. Tabs
+      const tabTv = document.getElementById('tab-tv');
+      const tabRadio = document.getElementById('tab-radio');
+      const panelTv = document.getElementById('panel-tv');
+      const panelRadio = document.getElementById('panel-radio');
+      const ON = 'px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all bg-matte text-cream shadow-sm';
+      const OFF = 'px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all text-ink/70 hover:text-ink';
+      function switchTab(active) {
+        const isTv = active === 'tv';
+        tabTv.setAttribute('aria-selected', String(isTv));
+        tabRadio.setAttribute('aria-selected', String(!isTv));
+        tabTv.className = isTv ? ON : OFF;
+        tabRadio.className = isTv ? OFF : ON;
+        panelTv.classList.toggle('hidden', !isTv);
+        panelRadio.classList.toggle('hidden', isTv);
+      }
+      tabTv.addEventListener('click', () => switchTab('tv'));
+      tabRadio.addEventListener('click', () => switchTab('radio'));
+
+      // 2. Mobile menu
+      const btn = document.getElementById('mobileMenuBtn');
+      const menu = document.getElementById('mobileMenu');
+      const iOpen = document.getElementById('menuIconOpen');
+      const iClose = document.getElementById('menuIconClose');
+      function setMenu(open) {
+        menu.classList.toggle('hidden', !open);
+        iOpen.classList.toggle('hidden', open);
+        iClose.classList.toggle('hidden', !open);
+        btn.setAttribute('aria-expanded', String(open));
+      }
+      btn.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+      document.querySelectorAll('.mobile-nav-link').forEach((l) => l.addEventListener('click', () => setMenu(false)));
+
+      // 3. Lightbox: arată imaginea dacă există, altfel un placeholder
+      const modal = document.getElementById('lightboxModal');
+      const stage = document.getElementById('lightboxStage');
+      const lbTitle = document.getElementById('lightboxTitle');
+      const lbCaption = document.getElementById('lightboxCaption');
+      function openLightbox(t) {
+        lbTitle.textContent = t.dataset.title || 'Captură PlanX';
+        lbCaption.textContent = t.dataset.caption || '';
+        stage.innerHTML = '';
+        const img = new Image();
+        img.alt = t.dataset.title || '';
+        img.className = 'w-full h-full object-contain';
+        img.onerror = () => { stage.innerHTML = '<p class="eyebrow text-copper">Captura va fi adăugată în curând</p>'; };
+        img.src = t.dataset.asset;
+        stage.appendChild(img);
+        modal.classList.remove('hidden'); modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLightbox() {
+        modal.classList.add('hidden'); modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+      document.querySelectorAll('.screenshot-trigger').forEach((b) => b.addEventListener('click', () => openLightbox(b)));
+      document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeLightbox(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeLightbox(); });
+
+      // 4. Formular: trimis prin Web3Forms (ca pe florensmedia.ro); mailto doar ca rezervă
+      const form = document.getElementById('trialForm');
+      const fb = document.getElementById('formFeedback');
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const show = (ok, msg) => {
+        fb.className = 'rounded-xl px-5 py-4 text-sm leading-relaxed border ' + (ok ? 'border-cream/30 bg-cream/10 text-cream' : 'border-copper/60 bg-copper/15 text-cream');
+        fb.textContent = msg;
+      };
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const v = (id) => document.getElementById(id).value.trim();
+        const nume = v('nume'), companie = v('companie');
+        if (!nume || !companie) { show(false, 'Completează numele și agenția, te rog.'); return; }
+        if (form.querySelector('[name="botcheck"]').checked) return;
+        const fd = new FormData();
+        fd.append('access_key', '66815ef5-a7ab-4827-904c-41d5406fb93c');
+        fd.append('subject', 'PlanX — solicitare demo / testare (' + companie + ')');
+        fd.append('from_name', 'PlanX — landing page');
+        fd.append('Nume', nume);
+        fd.append('Agenție / companie', companie);
+        fd.append('Modul', v('modul'));
+        fd.append('Număr de planneri', v('planneri') || '-');
+        fd.append('Mesaj', v('mesaj') || '-');
+        submitBtn.disabled = true; const label = submitBtn.textContent; submitBtn.textContent = 'SE TRIMITE…';
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Accept': 'application/json' }, body: fd });
+          const data = await res.json();
+          if (data.success) { form.reset(); show(true, 'Mulțumesc! Am primit solicitarea și revin în cel mult o zi lucrătoare.'); }
+          else throw new Error(data.message || 'eroare');
+        } catch (err) {
+          show(false, 'Mesajul nu a putut fi trimis. Scrie-mi direct la office@florensmedia.ro sau sună la +40 745 022 230.');
+        } finally { submitBtn.disabled = false; submitBtn.textContent = label; }
+      });
+
+      // 5. Back to top
+      const top = document.getElementById('scrollTopBtn');
+      window.addEventListener('scroll', function () {
+        const show = window.scrollY > 500;
+        top.classList.toggle('opacity-0', !show);
+        top.classList.toggle('pointer-events-none', !show);
+        top.classList.toggle('opacity-100', show);
+      });
+      top.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    })();
+  </script>
+</body>
+</html>
