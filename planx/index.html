@@ -46,6 +46,18 @@
     @media (min-width: 1280px) { .hero-shot { margin-right: -5rem; } }
     .planx { text-transform: none; letter-spacing: 0.03em; }
     .planx-x { font-weight: 600; }
+    /* Hero: testarea gratuită și siguranța datelor */
+    .hero-proof{display:grid;grid-template-columns:1fr;gap:14px;margin-top:40px;max-width:640px}
+    @media (min-width:640px){.hero-proof{grid-template-columns:1fr 1fr}}
+    .hero-card{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;border:1px solid rgb(196 146 107 / .45);background:rgb(255 255 255 / .05);transition:background-color .2s,border-color .2s}
+    .hero-card:hover{background:rgb(255 255 255 / .09);border-color:rgb(196 146 107)}
+    .hero-card-main{background:rgb(196 146 107 / .16);border-color:rgb(196 146 107)}
+    .hero-card-main:hover{background:rgb(196 146 107 / .24)}
+    .hero-card strong{display:block;font-weight:600;font-size:17px;line-height:1.3;color:#fff}
+    .hero-card-text{display:block;margin-top:4px;font-size:14px;line-height:1.5;opacity:.85}
+    .hero-card-num{font-size:46px;line-height:1;color:rgb(196 146 107);flex:none}
+    .hero-card-icon{width:36px;height:36px;color:rgb(196 146 107);flex:none}
+    .hero-card-link{text-decoration:underline;text-underline-offset:3px}
   </style>
 </head>
 <body class="overflow-x-hidden selection:bg-copper/30 selection:text-cream">
@@ -114,12 +126,22 @@
             </a>
           </div>
 
-          <p class="mt-6 text-sm text-cream/80 leading-relaxed">Testezi gratuit 30 de zile, fără obligații. <a href="#testare" class="underline decoration-copper/60 underline-offset-4 hover:text-copper">Cum funcționează</a></p>
-
-          <p class="mt-8 sm:mt-10 flex items-start gap-3 text-sm text-cream/65 leading-relaxed max-w-lg">
-            <svg class="w-[18px] h-[18px] mt-0.5 shrink-0 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path stroke-linecap="round" d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5" /></svg>
-            <span>Datele și condițiile comerciale rămân local. Nu pleacă din agenție.</span>
-          </p>
+          <div class="hero-proof">
+            <a href="#testare" class="hero-card hero-card-main">
+              <span class="font-editorial hero-card-num" aria-hidden="true">30</span>
+              <span>
+                <strong>30 de zile gratuit</strong>
+                <span class="hero-card-text">Testezi cu echipa ta, fără obligații. <span class="hero-card-link">Cum&nbsp;funcționează</span></span>
+              </span>
+            </a>
+            <a href="#securitate" class="hero-card">
+              <svg class="hero-card-icon" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path stroke-linecap="round" d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5" /></svg>
+              <span>
+                <strong>Datele rămân la tine</strong>
+                <span class="hero-card-text">Datele și condițiile comerciale rămân local. Nu pleacă din agenție.</span>
+              </span>
+            </a>
+          </div>
         </div>
 
         <!-- Captură reală PlanX.
