@@ -5,7 +5,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PlanX by Florens Media — software de media planning TV și Radio</title>
-  <meta name="description" content="PlanX: aplicație desktop pentru planificarea, evaluarea și monitorizarea campaniilor TV și Radio. Estimări pe audiențe măsurate, corectate cu sezonalitatea. Datele rămân pe calculatorul plannerului." />
+  <meta name="description" content="PlanX: aplicație desktop pentru planificarea, evaluarea și monitorizarea campaniilor TV și Radio. Estimări pe audiențe măsurate, cu corecție de sezon opțională. Datele rămân pe calculatorul plannerului." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,11 +57,11 @@
         FLORENS MEDIA <span class="text-copper mx-1.5">·</span> <span class="planx">Plan<span class="planx-x">X</span></span>
       </a>
       <nav class="hidden xl:flex items-center gap-6 text-xs tracking-[0.12em] uppercase text-bodydark">
-        <a href="#demo" class="hover:text-cream transition-colors">Demo</a>
+        <a href="#demo" class="hover:text-cream transition-colors">Video</a>
         <a href="#module" class="hover:text-cream transition-colors">Module</a>
         <a href="#securitate" class="hover:text-cream transition-colors">Securitate</a>
         <a href="#instalare" class="hover:text-cream transition-colors">Instalare</a>
-        <a href="#testare" class="hover:text-cream transition-colors">Testare</a>
+        <a href="#testare" class="hover:text-cream transition-colors">Demo</a>
         <a href="#contact" class="hover:text-cream transition-colors">Contact</a>
         <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="pl-6 border-l hairline-dark text-bodydark/75 hover:text-copper transition-colors whitespace-nowrap">← florensmedia.ro</a>
       </nav>
@@ -72,11 +72,11 @@
     </div>
     <div id="mobileMenu" class="hidden xl:hidden bg-charcoal border-t hairline-dark">
       <div class="px-6 py-6 flex flex-col gap-3 text-xs tracking-[0.14em] uppercase text-bodydark">
-        <a href="#demo" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Demo</a>
+        <a href="#demo" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Video</a>
         <a href="#module" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Module</a>
         <a href="#securitate" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Securitate</a>
         <a href="#instalare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Instalare</a>
-        <a href="#testare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Testare</a>
+        <a href="#testare" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Demo</a>
         <a href="#contact" class="mobile-nav-link py-2.5 border-b hairline-dark hover:text-cream">Contact</a>
         <a href="https://florensmedia.ro" target="_blank" rel="noopener noreferrer" class="py-2.5 text-copper">← florensmedia.ro</a>
       </div>
@@ -114,7 +114,7 @@
             </a>
           </div>
 
-          <p class="mt-6 text-sm text-cream/80 leading-relaxed">Testați gratuit 30 de zile, fără obligații. <a href="#testare" class="underline decoration-copper/60 underline-offset-4 hover:text-copper">Cum funcționează</a></p>
+          <p class="mt-6 text-sm text-cream/80 leading-relaxed">Demo de 15 minute, pe felul în care lucrează echipa ta. <a href="#testare" class="underline decoration-copper/60 underline-offset-4 hover:text-copper">Cum decurge</a></p>
 
           <p class="mt-8 sm:mt-10 flex items-start gap-3 text-sm text-cream/65 leading-relaxed max-w-lg">
             <svg class="w-[18px] h-[18px] mt-0.5 shrink-0 text-copper" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2" /><path stroke-linecap="round" d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3M12 14.5v2.5" /></svg>
@@ -182,7 +182,7 @@
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 pb-10 border-b hairline-light">
         <div>
           <p class="eyebrow text-copper mb-2">01 · CE FACE <span class="planx">Plan<span class="planx-x">X</span></span></p>
-          <p class="text-sm text-bodylight">Două module în aceeași aplicație, TV și Radio: le folosești pe amândouă sau doar pe unul. Mai jos vezi fluxul de lucru, demo-ul video și capturi pentru fiecare.</p>
+          <p class="text-sm text-bodylight">Planul TV și planul Radio, deschise în aceeași fereastră. Treci de la unul la altul fără să închizi nimic. Le folosești pe amândouă sau doar pe unul.</p>
         </div>
         <div class="inline-flex p-1.5 rounded-full bg-matte/5 border hairline-light self-start sm:self-auto" role="tablist" aria-label="Module PlanX">
           <button id="tab-tv" type="button" role="tab" aria-selected="true" aria-controls="panel-tv" class="px-6 py-2.5 rounded-full whitespace-nowrap text-xs tracking-[0.14em] uppercase font-medium transition-all bg-matte text-cream shadow-sm"><span class="planx">Plan<span class="planx-x">X</span></span> TV</button>
@@ -197,7 +197,7 @@
             Planul TV pornește de la audiența fiecărui break.
           </h2>
           <p class="text-bodylight text-base sm:text-lg leading-relaxed">
-            PlanX TV lucrează direct cu InstarAnalytics, pe licența agenției. Preia audiențele pe break-uri, pe targetul de brand și pe targetul de vânzare al fiecărei stații, aplică deal-urile și construiește planul. Apoi calculează reach-ul și urmărește difuzarea față de plan.
+            PlanX TV lucrează direct cu InstarAnalytics, pe licența agenției. Preia audiențele pe break-uri, pe targetul de brand și pe targetul de buying al fiecărei stații, aplică deal-urile și construiește planul. Apoi calculează reach-ul și urmărește difuzarea față de plan.
           </p>
         </div>
 
@@ -211,7 +211,9 @@
               <li><strong class="font-medium text-ink">Maintenance plan</strong>: TRP-ul cel mai ieftin, între flight-urile principale.</li>
               <li><strong class="font-medium text-ink">By budget</strong> sau <strong class="font-medium text-ink">By TRP</strong>: cheltuiești bugetul la cel mai bun cost sau ajungi la numărul de TRP cerut.</li>
               <li>Limite pe stație și daypart, minim prime time, spoturi pe zi, oră și program, prag minim de audiență, premium positions.</li>
-              <li>Zile echilibrate: spoturile și bugetul se împart uniform pe zilele săptămânii, fără să pierzi un break clar mai bun.</li>
+              <li>Prime Time-ul se împarte pe ore după potențialul fiecărei stații, cu suprataxele incluse.</li>
+              <li>Dacă planul are mai puțin Prime Time decât cere brief-ul, PlanX te avertizează.</li>
+              <li>Zile echilibrate: spoturile și bugetul se împart echilibrat pe zilele săptămânii, iar un break clar mai bun are prioritate.</li>
             </ul>
           </div>
           <div>
@@ -230,6 +232,7 @@
             <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Din plan în comenzi, apoi în post-buy</h3>
             <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
               <li>Audiențele, reach-ul și monitoringul se rulează din PlanX: pornește singur InstarAnalytics, rulează analizele și încarcă rezultatele.</li>
+              <li>Grila de programe a stațiilor mari se încarcă din InstarAnalytics odată cu audiențele.</li>
               <li>Reach 1+, 2+, 3+ pe planul final, prin analiza de reach din InstarAnalytics.</li>
               <li>Export pentru client și comanda fiecărei stații, în Excel, fără formulele interne.</li>
               <li>Monitoring: spoturile difuzate, încărcate din InstarAnalytics și comparate cu planul (TRP, cost, poziții, creații), cu situația fiecărei linii.</li>
@@ -248,7 +251,7 @@
           <p class="eyebrow text-copper mb-3">01 · SEZONALITATEA</p>
           <h3 class="font-editorial text-xl sm:text-2xl text-cream font-normal mb-3">Estimări care țin cont de perioada anului</h3>
           <p class="text-cream/75 text-sm sm:text-base leading-relaxed font-light">
-            Audiențele nu livrează la fel în fiecare lună. Estimarea PlanX ține cont de sezonalitate, iar corecția se vede în plan și poate fi modificată oricând.
+            PlanX calculează corecția de sezon din audiențele de anul trecut. Tu decizi dacă o aplici și o poți modifica oricând.
           </p>
         </div>
         <div class="pt-7 border-t border-cream/20">
@@ -309,7 +312,7 @@
             Clientul cere altă variantă de buget? Planul se reface în câteva secunde.
           </h2>
           <p class="text-bodylight text-base sm:text-lg leading-relaxed">
-            În Excel, fiecare variantă de buget înseamnă spoturi mutate de mână pe stații și ore. PlanX Radio pornește de la rate card, deal-uri și audiențele SAR, împarte bugetul pe stații și intervale orare, și arată imediat GRP-ul, reach-ul și costul fiecărei variante.
+            În Excel, fiecare variantă de buget înseamnă spoturi mutate de mână pe stații și ore. PlanX Radio pornește de la rate card, deal-uri și audiențele SAR, împarte bugetul pe stații și intervale orare, și arată imediat GRP-ul, reach-ul estimat și costul fiecărei variante.
           </p>
         </div>
 
@@ -336,7 +339,7 @@
             <p class="eyebrow text-copper mb-3">03 · REZULTAT ȘI COMENZI</p>
             <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Summary, station sheet, export</h3>
             <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
-              <li>Summary: buget, GRP, reach, cost per stație și discount efectiv.</li>
+              <li>Summary: buget, GRP, reach estimat, cost per stație și discount efectiv.</li>
               <li>Grila pe stații, editabilă spot cu spot.</li>
               <li>Export: planul pentru client și comenzile pentru stații.</li>
             </ul>
@@ -396,13 +399,13 @@
         </div>
         <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
           <p class="eyebrow text-copper mb-3">02</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Datele de audiență rămân pe licența voastră</h3>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Datele de audiență rămân pe licența ta</h3>
           <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">PlanX nu vine cu audiențe și nu le trimite nicăieri. Folosește exporturile din InstarAnalytics și datele SAR pe care agenția le are deja, pe propriile licențe.</p>
         </div>
         <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
           <p class="eyebrow text-copper mb-3">03</p>
           <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Licență legată de calculator</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Cheia de licență funcționează doar pe calculatorul pentru care a fost emisă, cu parolă la fiecare pornire. Planurile salvate se deschid doar cu o licență validă, deci un fișier trimis din greșeală nu poate fi citit în afara agenției.</p>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Cheia de licență funcționează doar pe calculatorul pentru care a fost emisă, cu parolă la fiecare pornire. Planurile TV și Radio se salvează criptate și se deschid doar în PlanX, cu o licență validă.</p>
         </div>
         <div class="p-7 sm:p-9 rounded-2xl border hairline-dark bg-charcoal/50">
           <p class="eyebrow text-copper mb-3">04</p>
@@ -454,14 +457,14 @@
               <span class="font-editorial text-3xl text-copper w-10 shrink-0">3</span>
               <div>
                 <h3 class="font-editorial text-xl text-ink mb-1.5">Alegi folderul InstarAnalytics</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">O singură dată, de obicei C:\Infosys+. PlanX își găsește singur subfolderele de export. Primești analizele și batch-urile InstarAnalytics gata făcute; schimbi doar brandul și targeturile de cumpărare ale stațiilor.</p>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">O singură dată, de obicei C:\Infosys+. PlanX își găsește singur subfolderele de export. Primești analizele și batch-urile InstarAnalytics gata făcute; schimbi doar brandul și targeturile de buying ale stațiilor.</p>
               </div>
             </li>
             <li class="flex gap-5 py-6 border-t border-b hairline-light">
               <span class="font-editorial text-3xl text-copper w-10 shrink-0">4</span>
               <div>
                 <h3 class="font-editorial text-xl text-ink mb-1.5">Faci primul plan</h3>
-                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Campania, deal-urile, Run. La demo parcurgem împreună un brief real al vostru.</p>
+                <p class="text-sm sm:text-base text-bodylight leading-relaxed">Campania, deal-urile, Run. La demo parcurgem împreună un exemplu de plan.</p>
               </div>
             </li>
           </ol>
@@ -474,26 +477,26 @@
   <section id="testare" class="bg-matte text-cream py-20 sm:py-28">
     <div class="max-w-6xl mx-auto px-5 sm:px-8">
       <div class="mb-14 sm:mb-16">
-        <p class="eyebrow text-copper mb-4">04 · CUM FUNCȚIONEAZĂ TESTAREA</p>
+        <p class="eyebrow text-copper mb-4">04 · DEMO</p>
         <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl text-cream font-normal leading-[1.2]">
-          Testați 30 de zile gratuit.
+          Cum decurge demo-ul.
         </h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 sm:gap-10">
         <div class="pt-7 border-t hairline-dark">
           <p class="eyebrow text-copper mb-3">01</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Demo de 15 minute</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Parcurgem fluxul pentru TV, Radio sau ambele, pe felul în care lucrează echipa voastră, și stabilim ce trebuie adaptat.</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Ne scrii</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Completezi formularul sau ne scrii direct. Stabilim împreună o oră pentru o discuție online de 15 minute.</p>
         </div>
         <div class="pt-7 border-t hairline-dark">
           <p class="eyebrow text-copper mb-3">02</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">30 de zile pe calculatoarele voastre</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Primiți licențe de evaluare și testați PlanX. Vă ajutăm la pornire și la configurarea InstarAnalytics.</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Demo de 15 minute</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Parcurgem fluxul pentru TV, Radio sau ambele, pe felul în care lucrează echipa ta, și vedem ce trebuie adaptat.</p>
         </div>
         <div class="pt-7 border-t hairline-dark">
           <p class="eyebrow text-copper mb-3">03</p>
-          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Decideți după rezultate</h3>
-          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Dacă PlanX vă scurtează timpul de lucru, continuăm. Dacă nu, licența expiră și nu aveți nicio obligație.</p>
+          <h3 class="font-editorial text-2xl text-cream font-normal mb-3">Decizi tu</h3>
+          <p class="text-bodydark text-sm sm:text-base leading-relaxed font-light">Dacă PlanX ți se potrivește, discutăm licențele și adaptările de care ai nevoie. Demo-ul nu te obligă la nimic.</p>
         </div>
       </div>
     </div>
@@ -522,15 +525,15 @@
           </details>
           <details class="border-b hairline-light py-5">
             <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Pot importa planurile făcute deja în Excel?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da, la TV, dacă planul e organizat pe break-uri și zile, cu o coloană de spoturi. PlanX verifică automat că numărul de spoturi se potrivește cu fișierul original. Pentru alte formate, ne trimiteți un exemplu și verificăm.</p>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Importul se poate adapta pentru formatul tău. Ne trimiți un exemplu și verificăm. În station sheet poți lipi oricând coduri de spot copiate din Excel.</p>
           </details>
           <details class="border-b hairline-light py-5">
             <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Are nevoie de internet?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
             <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Nu. Licența se verifică pe calculator, iar planurile se salvează local. Internetul îl folosești doar ca să primești versiunile noi.</p>
           </details>
           <details class="border-b hairline-light py-5">
-            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Se poate adapta PlanX la felul în care lucrăm?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
-            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da. PlanX se poate adapta la nevoile agenției și ale clienților ei: formatul planului trimis clientului și al comenzilor către stații, importul planurilor existente, targeturile folosite și regulile de planificare. Adaptările le stabilim împreună, la demo sau în perioada de testare.</p>
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Se poate adapta PlanX la felul în care lucrează echipa mea?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da. PlanX se poate adapta la nevoile agenției și ale clienților ei: formatul planului trimis clientului și al comenzilor către stații, importul planurilor existente, targeturile folosite și regulile de planificare. Adaptările le stabilim împreună, la demo.</p>
           </details>
           <details class="border-b hairline-light py-5">
             <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cum se fac actualizările?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
@@ -551,7 +554,7 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
         <div class="lg:col-span-5">
           <h2 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] text-cream font-normal leading-[1.2] mb-6">Vrei să vezi PlanX pe un brief al echipei tale?</h2>
-          <p class="text-sm sm:text-base text-cream/80 leading-relaxed mb-10 font-light">Scrie-mi direct sau completează formularul pentru un demo de 15 minute și acces la testarea de 30 de zile.</p>
+          <p class="text-sm sm:text-base text-cream/80 leading-relaxed mb-10 font-light">Scrie-ne direct sau completează formularul pentru un demo de 15 minute.</p>
           <div class="space-y-6 pt-8 border-t border-cream/15">
             <div>
               <p class="eyebrow text-cream/60 mb-1.5">TELEFON</p>
@@ -579,6 +582,16 @@
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
               <div>
+                <label for="email" class="eyebrow text-cream/70 block mb-1">EMAIL *</label>
+                <input id="email" name="email" type="email" required autocomplete="email" placeholder="nume@agentie.ro" class="editorial-input" />
+              </div>
+              <div>
+                <label for="telefon" class="eyebrow text-cream/70 block mb-1">TELEFON</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="Opțional" class="editorial-input" />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-7">
+              <div>
                 <label for="modul" class="eyebrow text-cream/70 block mb-1">MODUL DE INTERES</label>
                 <select id="modul" name="modul" class="editorial-input editorial-select cursor-pointer">
                   <option value="PlanX TV și Radio">PlanX TV și Radio</option>
@@ -593,7 +606,7 @@
             </div>
             <div>
               <label for="mesaj" class="eyebrow text-cream/70 block mb-1">MESAJ</label>
-              <textarea id="mesaj" name="mesaj" rows="3" placeholder="Opțional: preferi întâi un demo sau direct testarea?" class="editorial-input resize-none"></textarea>
+              <textarea id="mesaj" name="mesaj" rows="3" placeholder="Opțional: ce tip de campanii planifici?" class="editorial-input resize-none"></textarea>
             </div>
             <p class="text-xs text-cream/60 leading-relaxed">Datele trimise ajung doar la Florens Media și le folosim ca să te contactăm. Detalii în <a href="https://florensmedia.ro/confidentialitate.html" target="_blank" rel="noopener noreferrer" class="underline hover:text-copper">politica de confidențialitate</a>.</p>
             <div id="formFeedback" class="hidden rounded-xl px-5 py-4 text-sm leading-relaxed border"></div>
@@ -710,15 +723,18 @@
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         const v = (id) => document.getElementById(id).value.trim();
-        const nume = v('nume'), companie = v('companie');
-        if (!nume || !companie) { show(false, 'Completează numele și agenția, te rog.'); return; }
+        const nume = v('nume'), companie = v('companie'), email = v('email');
+        if (!nume || !companie || !email) { show(false, 'Completează numele, agenția și emailul, te rog.'); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { show(false, 'Adresa de email nu pare corectă.'); return; }
         if (form.querySelector('[name="botcheck"]').checked) return;
         const fd = new FormData();
         fd.append('access_key', '66815ef5-a7ab-4827-904c-41d5406fb93c');
-        fd.append('subject', 'PlanX — solicitare demo / testare (' + companie + ')');
+        fd.append('subject', 'PlanX — solicitare demo (' + companie + ')');
         fd.append('from_name', 'PlanX — landing page');
         fd.append('Nume', nume);
         fd.append('Agentie / companie', companie);
+        fd.append('email', email);
+        fd.append('Telefon', v('telefon') || '-');
         fd.append('Modul', v('modul'));
         fd.append('Numar de planneri', v('planneri') || '-');
         fd.append('Mesaj', v('mesaj') || '-');
@@ -726,10 +742,10 @@
         try {
           const res = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Accept': 'application/json' }, body: fd });
           const data = await res.json();
-          if (data.success) { form.reset(); show(true, 'Mulțumesc! Am primit solicitarea și revin în cel mult o zi lucrătoare.'); }
+          if (data.success) { form.reset(); show(true, 'Mulțumim! Am primit solicitarea și revenim în cel mult o zi lucrătoare.'); }
           else throw new Error(data.message || 'eroare');
         } catch (err) {
-          show(false, 'Mesajul nu a putut fi trimis. Scrie-mi direct la office@florensmedia.ro sau sună la +40 745 022 230.');
+          show(false, 'Mesajul nu a putut fi trimis. Scrie-ne direct la office@florensmedia.ro sau sună la +40 745 022 230.');
         } finally { submitBtn.disabled = false; submitBtn.textContent = label; }
       });
 
