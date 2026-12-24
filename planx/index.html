@@ -257,6 +257,7 @@
               <li>Grila de programe a stațiilor mari se încarcă din InstarAnalytics odată cu audiențele.</li>
               <li>Reach 1+, 2+, 3+ pe planul final, prin analiza de reach din InstarAnalytics.</li>
               <li>Export pentru client și comanda fiecărei stații, în Excel, fără formulele interne.</li>
+              <li>Verificare înainte de export: dacă sumele nu se potrivesc sau lipsește un preț, planul pentru client nu pleacă până nu corectezi.</li>
               <li>Monitoring: spoturile difuzate, încărcate din InstarAnalytics și comparate cu planul (TRP, cost, poziții, creații), cu situația fiecărei linii.</li>
             </ul>
           </div>
@@ -344,7 +345,7 @@
             <h3 class="font-editorial text-2xl text-ink font-normal mb-4">Budget % sau spots / day</h3>
             <ul class="feature-list space-y-2.5 text-bodylight text-sm sm:text-base leading-relaxed">
               <li>Alegi stațiile și cota de buget a fiecăreia, sau numărul de spoturi pe zi.</li>
-              <li>Run: planul complet pe stații, zile și ore, fără să depășească bugetul.</li>
+              <li>Run: planul complet pe stații, zile și ore, în bugetul dat. La spots / day, PlanX te anunță dacă spoturile cerute depășesc bugetul.</li>
               <li>Schimbi bugetul, dai Run din nou, ai varianta nouă.</li>
             </ul>
           </div>
@@ -364,6 +365,7 @@
               <li>Summary: buget, GRP, reach estimat, cost per stație și discount efectiv.</li>
               <li>Grila pe stații, editabilă spot cu spot.</li>
               <li>Export: planul pentru client și comenzile pentru stații.</li>
+              <li>Verificare înainte de export: dacă sumele nu se potrivesc sau lipsește un preț, planul pentru client nu pleacă până nu corectezi.</li>
             </ul>
           </div>
         </div>
@@ -556,6 +558,10 @@
           <details class="border-b hairline-light py-5">
             <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Se poate adapta PlanX la felul în care lucrează echipa mea?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
             <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Da. PlanX se poate adapta la nevoile agenției și ale clienților ei: formatul planului trimis clientului și al comenzilor către stații, importul planurilor existente, targeturile folosite și regulile de planificare. Adaptările le stabilim împreună, la demo sau în perioada de testare.</p>
+          </details>
+          <details class="border-b hairline-light py-5">
+            <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cum știu că cifrele sunt corecte?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
+            <p class="text-sm sm:text-base text-bodylight leading-relaxed mt-3">Fiecare versiune trece prin peste 1.300 de verificări automate, iar costurile sunt recalculate separat de program. La TV, poți exporta un fișier Excel cu formule, în care vezi calculul fiecărui spot.</p>
           </details>
           <details class="border-b hairline-light py-5">
             <summary class="flex items-start justify-between gap-4"><span class="font-editorial text-lg sm:text-xl">Cum se fac actualizările?</span><span class="faq-plus text-copper text-2xl leading-none">+</span></summary>
